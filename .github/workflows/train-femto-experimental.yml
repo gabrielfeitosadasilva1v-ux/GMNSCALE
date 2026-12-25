@@ -34,7 +34,9 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install training dependencies
-        run: python -m pip install --upgrade pip numpy torch
+        run: |
+          python -m pip install --upgrade pip numpy
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
       - name: Train and pack 168-float Femto weights
         run: |
           python GnmScale/experimental/femto-rebuild-workbench/train_femto.py \
