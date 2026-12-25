@@ -1,0 +1,104 @@
+name: Inspect GnmScale PS4 app for model selector
+
+on:
+  push:
+    branches: [experiment/fourth-model-menu-audit]
+    paths:
+      - ".github/workflows/inspect-gnmscale-app.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    steps:
+      - name: Checkout GnmScale repository
+        uses: actions/checkout@v4
+        with:
+          ref: experiment/fourth-model-menu-audit
+
+      - name: Checkout LibOrbisPkg extractor
+        uses: actions/checkout@v4
+        with:
+          repository: maxton/LibOrbisPkg
+          path: tools/LibOrbisPkg
+
+      - name: Set up .NET 3.1
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 3.1.426
+
+      - name: Build PkgTool
+        run: |
+          dotnet build tools/LibOrbisPkg/PkgTool.Core/PkgTool.Core.csproj -c Release -o tools/pkgtool-out
+
+      - name: Download official no-FG GnmScale package
+        shell: bash
+        run: |
+          set -euo pipefail
+          PAGE='https://www.mediafire.com/file/6s7bk3jhlziwr5r/IV0000-GNMS00001_00-GNMSCALE00000000-nofg.pkg/file'
+          mkdir -p work
+          curl --fail --location --retry 3 --retry-all-errors \
+            --user-agent 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36' \
+            "$PAGE" --output work/mediafire-page.html
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from urllib.parse import urlparse
+          import re
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.urls=[]
+              def handle_starttag(self, tag, attrs):
+                  a=dict(attrs)
+                  if tag == "a" and (a.get("id") == "downloadButton" or "download" in a.get("class","").lower()):
+                      if a.get("href"): self.urls.append(a["href"])
+          p=Links()
+          html=open("work/mediafire-page.html", encoding="utf-8", errors="replace").read()
+          p.feed(html)
+          candidates=[u for u in p.urls if urlparse(u).scheme in ("http","https")]
+          if not candidates:
+              candidates=re.findall(r'https?://[^"\\s<>]+', html)
+              candidates=[u.replace("&amp;","&") for u in candidates if "download" in u.lower() or "mediafire" in u.lower()]
+          if not candidates:
+              raise SystemExit("MediaFire direct download URL not found")
+          open("work/direct-url.txt","w").write(candidates[0])
+          PY
+          curl --fail --location --retry 3 --retry-all-errors \
+            --user-agent 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36' \
+            --referer 'https://www.mediafire.com/' \
+            "$(cat work/direct-url.txt)" --output work/GnmScale-NOFG.pkg
+          test "$(stat -c%s work/GnmScale-NOFG.pkg)" -gt 1000000
+          test "$(od -An -tx1 -N4 work/GnmScale-NOFG.pkg | tr -d ' \\n')" = "7f434e54"
+          sha256sum work/GnmScale-NOFG.pkg | tee work/SHA256.txt
+
+      - name: Extract PKG and inspect application files
+        shell: bash
+        run: |
+          set -euo pipefail
+          TOOL="tools/pkgtool-out/PkgTool.Core.dll"
+          dotnet "$TOOL" pkg_listentries work/GnmScale-NOFG.pkg | tee work/pkg-entries.txt
+          dotnet "$TOOL" pkg_extract --passcode fake work/GnmScale-NOFG.pkg work/extracted
+          find work/extracted -type f -printf '%p %s bytes\\n' | sort | tee work/extracted-files.txt
+          mkdir -p work/binary-inspection
+          while IFS= read -r -d '' f; do
+            base="$(basename "$f")"
+            file "$f" >> work/binary-inspection/file-types.txt || true
+            case "$base" in
+              eboot.bin|*.elf|*.sprx|*.prx|*.so|*.self)
+                strings -a -n 4 "$f" > "work/binary-inspection/$base.strings.txt" || true
+                ;;
+            esac
+          done < <(find work/extracted -type f -print0)
+          grep -RiaE 'fbsr|femto|model|upscal|manifest|preset|select|menu|shader|rcas' work/binary-inspection > work/binary-inspection/relevant-strings.txt || true
+          grep -RiaE 'models/|manifest.json|model=' work/extracted --include='*.json' --include='*.ini' --include='*.xml' --include='*.txt' > work/binary-inspection/config-model-references.txt || true
+
+      - name: Upload complete app inspection
+        uses: actions/upload-artifact@v4
+        with:
+          name: gnmscale-app-selector-inspection
+          path: work/
+          if-no-files-found: error
+          retention-days: 14
