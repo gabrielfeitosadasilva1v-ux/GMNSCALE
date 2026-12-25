@@ -1,6 +1,11 @@
 name: Train Femto-compatible experimental weights
 
 on:
+  push:
+    branches: [experiment/femto-rebuild-workbench]
+    paths:
+      - "GnmScale/experimental/femto-rebuild-workbench/**"
+      - ".github/workflows/train-femto-experimental.yml"
   workflow_dispatch:
     inputs:
       epochs:
@@ -36,8 +41,8 @@ jobs:
           python GnmScale/experimental/femto-rebuild-workbench/train_femto.py \
             --dataset GnmScale/dataset/CUSA03041 \
             --out build/femto-trained \
-            --epochs "${{ inputs.epochs }}" \
-            --steps-per-epoch "${{ inputs.steps_per_epoch }}"
+            --epochs "${{ inputs.epochs || '150' }}" \
+            --steps-per-epoch "${{ inputs.steps_per_epoch || '80' }}"
       - name: Verify binary layout
         run: |
           python - <<'PY'
