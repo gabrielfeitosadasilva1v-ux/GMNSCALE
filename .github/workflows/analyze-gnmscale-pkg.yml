@@ -68,7 +68,7 @@ jobs:
           echo "Downloaded bytes: $SIZE"
           MAGIC=$(od -An -tx1 -N4 work/GnmScale-NOFG.pkg | tr -d ' \\n')
           echo "First four bytes: $MAGIC"
-          if [ "$SIZE" -lt 1000000 ] || [ "$MAGIC" != "7f504b47" ]; then
+          if [ "$SIZE" -lt 1000000 ] || [ "$MAGIC" != "7f434e54" ]; then
             echo "Download is not a valid PS4 PKG; response details:"
             file work/GnmScale-NOFG.pkg || true
             head -c 1000 work/GnmScale-NOFG.pkg || true
