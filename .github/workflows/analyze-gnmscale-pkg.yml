@@ -12,29 +12,66 @@ permissions:
 jobs:
   download-and-inspect:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
-      - name: Download PKG from MediaFire
+      - name: Resolve MediaFire direct download URL
         shell: bash
         run: |
           set -euo pipefail
-          URL='https://www.mediafire.com/file/6s7bk3jhlziwr5r/IV0000-GNMS00001_00-GNMSCALE00000000-nofg.pkg/file'
+          PAGE='https://www.mediafire.com/file/6s7bk3jhlziwr5r/IV0000-GNMS00001_00-GNMSCALE00000000-nofg.pkg/file'
           mkdir -p work
           curl --fail --location --retry 3 --retry-all-errors \
-            --user-agent 'Mozilla/5.0' "$URL" \
-            --output work/GnmScale-NOFG.pkg
+            --user-agent 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36' \
+            --header 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8' \
+            "$PAGE" --output work/mediafire-page.html
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from urllib.parse import urlparse
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.urls=[]
+              def handle_starttag(self, tag, attrs):
+                  a=dict(attrs)
+                  if tag == "a" and (a.get("id") == "downloadButton" or "download" in a.get("class","").lower()):
+                      if a.get("href"): self.urls.append(a["href"])
+          p=Links()
+          with open("work/mediafire-page.html", encoding="utf-8", errors="replace") as f: p.feed(f.read())
+          candidates=[u for u in p.urls if urlparse(u).scheme in ("http","https")]
+          if not candidates:
+              import re
+              html=open("work/mediafire-page.html", encoding="utf-8", errors="replace").read()
+              candidates=re.findall(r'https?://[^"\\s<>]+', html)
+              candidates=[u.replace("&amp;","&") for u in candidates if "download" in u.lower() or "mediafire" in u.lower()]
+          if not candidates:
+              print("Não foi encontrado link direto no HTML. Trechos relevantes:")
+              html=open("work/mediafire-page.html", encoding="utf-8", errors="replace").read()
+              for term in ("downloadButton","download_link","aria-label","captcha","error"):
+                  i=html.lower().find(term.lower())
+                  if i>=0: print(html[max(0,i-300):i+900])
+              raise SystemExit("MediaFire não expôs um link direto para download.")
+          url=candidates[0]
+          print("Resolved download host:", urlparse(url).netloc)
+          with open("work/direct-url.txt","w") as f: f.write(url)
+          PY
+
+      - name: Download and validate PKG
+        shell: bash
+        run: |
+          set -euo pipefail
+          URL="$(cat work/direct-url.txt)"
+          curl --fail --location --retry 3 --retry-all-errors \
+            --user-agent 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36' \
+            --referer 'https://www.mediafire.com/' \
+            "$URL" --output work/GnmScale-NOFG.pkg
           SIZE=$(stat -c%s work/GnmScale-NOFG.pkg)
           echo "Downloaded bytes: $SIZE"
-          if [ "$SIZE" -lt 1000000 ]; then
-            echo "Download is unexpectedly small; likely a MediaFire HTML page."
-            head -c 500 work/GnmScale-NOFG.pkg || true
-            exit 1
-          fi
-          MAGIC=$(od -An -tx1 -N4 work/GnmScale-NOFG.pkg | tr -d ' \n')
+          MAGIC=$(od -An -tx1 -N4 work/GnmScale-NOFG.pkg | tr -d ' \\n')
           echo "First four bytes: $MAGIC"
-          if [ "$MAGIC" != "7f504b47" ]; then
-            echo "The downloaded file does not have the expected PS4 PKG magic."
+          if [ "$SIZE" -lt 1000000 ] || [ "$MAGIC" != "7f504b47" ]; then
+            echo "Download is not a valid PS4 PKG; response details:"
             file work/GnmScale-NOFG.pkg || true
+            head -c 1000 work/GnmScale-NOFG.pkg || true
             exit 1
           fi
           sha256sum work/GnmScale-NOFG.pkg | tee work/SHA256.txt
@@ -50,7 +87,7 @@ jobs:
           7z l work/GnmScale-NOFG.pkg > work/7zip-listing.txt 2>&1
           echo "7z exit code: $?" >> work/7zip-listing.txt
           strings -a -n 8 work/GnmScale-NOFG.pkg > work/strings.txt
-          grep -Eai 'GNMSCALE|GnmScale|\.prx|\.sprx|\.elf|\.json|\.ini|shader|source|github|version|frame|hdr|fbsr|fbfg' work/strings.txt > work/relevant-strings.txt || true
+          grep -Eai 'GNMSCALE|GnmScale|\\.prx|\\.sprx|\\.elf|\\.json|\\.ini|shader|source|github|version|frame|hdr|fbsr|fbfg' work/strings.txt > work/relevant-strings.txt || true
           set -e
 
       - name: Upload package and inspection report
