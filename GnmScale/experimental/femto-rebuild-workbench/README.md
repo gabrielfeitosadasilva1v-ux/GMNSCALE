@@ -53,3 +53,5 @@ Para gerar um `.sb` novo e carregável ainda precisamos:
 ## Weight-training pipeline
 
 `train_femto.py` trains the exact 3→4→3 residual topology described by the existing Femto manifest and packs 168 little-endian FP32 values into the manifest's declared offsets. The workflow reuses the known-good Femto `.sb` and manifest in a separate model directory; the output is a candidate for PS4 testing, not a claim of measured visual improvement.
+
+Packing correction: the tail stores 16 padded weights (4 output × 4 input) followed by 4 padded biases, matching offsets 148 and 164 in the Femto manifest.
