@@ -1,0 +1,62 @@
+{
+  "model": "SRNetFemto",
+  "approach": "head/body 3x3 + tail 1x1, pass FUSI",
+  "fused": true,
+  "tail_kernel": 1,
+  "scale": 1,
+  "width": 4,
+  "depth": 0,
+  "epoch": 150,
+  "target": "cs_5_0",
+  "api": "DirectX 11",
+  "threadgroup": [
+    8,
+    8,
+    1
+  ],
+  "fp16_textures": true,
+  "tex_format": "R16G16B16A16_FLOAT",
+  "activation_storage": "Texture2DArray<float4> packed (4 canali/slice)",
+  "weights_file": "weights.bin",
+  "weights_dtype": "float32_le",
+  "weights_layout": "per layer: pesi[((oc*k*k+tap)*Sin+si)*4+comp], tap=ky*k+kx, ic=si*4+comp; poi bias[Cout_pad]. k=3 per head/body, 1 per il tail.",
+  "grids": {
+    "lr": "Wd=Hd=risoluzione INPUT"
+  },
+  "dispatch": "ceil(Wgrid/8) x ceil(Hgrid/8)",
+  "cost": {
+    "head_mac": 144,
+    "body_mac": 0,
+    "tail_mac": 12,
+    "mac_per_px": 156,
+    "passes": 1,
+    "activation_buffers": 0,
+    "bw_slices": 0
+  },
+  "buffers": {},
+  "passes": [
+    {
+      "shader": "net_fused.hlsl",
+      "type": "conv_fused_residual",
+      "texture_in": "input_lr",
+      "texture_out": "result",
+      "grid": "lr",
+      "weight_buffer": "W",
+      "act": "lrelu",
+      "cin": 3,
+      "cout": 3,
+      "width": 4,
+      "tail_kernel": 1,
+      "weights_float_offset": 0,
+      "weights_float_count": 168,
+      "bias_float_offset": 144,
+      "head_bias_float_offset": 144,
+      "tail_weights_float_offset": 148,
+      "tail_bias_float_offset": 164,
+      "intensity_float_offset": 148,
+      "intensity_float_count": 20,
+      "stencil_radius": 1
+    }
+  ],
+  "note": "Tail 1x1: a depth=0 l'intera rete e' un pass solo, la hidden sta nei registri (niente groupshared, niente alone ridondante) e non c'e' nessuna texture di attivazione. L'intensita' va applicata al range intensity_float_offset/count, che e' quello del SOLO tail."
+}

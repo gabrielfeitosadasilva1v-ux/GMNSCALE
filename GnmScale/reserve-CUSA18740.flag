@@ -1,0 +1,5 @@
+# GnmScale: in questo gioco la memoria diretta per i buffer della frame
+# generation non c'era. All'avvio se ne prenotano tanti quanti dice
+# buffer= (0 = in questo gioco non ci stanno). Cancella il file per
+# ripartire da capo.
+buffer=2

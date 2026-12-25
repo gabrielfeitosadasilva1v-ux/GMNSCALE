@@ -1,0 +1,252 @@
+================================================================
+ GnmScale - log dell'app. Tempo = dall'avvio dell'app.
+ Livelli: I informazione, W avviso, E errore (cerca ' E ' e ' W ').
+ La sessione precedente e' in app.prev.log.
+================================================================
+[sessione] GnmScale 01.00 | git 18cc8b8 | compilato Oct 29 2026 10:40:50 | senza frame generation
+[sessione] avvio del log: 2026-11-15 03:36:11 (ora della console)
+[sessione] console: firmware 13.52 (13520001) | PS4 (base o Slim)
+00:00:01.745 I main: start
+00:00:03.152 I deploy: modelli 105, copyTree ok
+00:00:03.274 I main: deploy -> goldhen=1 plugin=1 modelli=105 (Installazione OK (105 file))
+00:00:03.278 I jailbreak: load /app0/Media/jb.prx -> 0x0000207E
+00:00:03.280 I jailbreak: jailbreak_me() -> 0
+00:00:03.280 I jailbreak: chroot(/) -> -1
+00:00:03.280 I jailbreak: ok (uid=0 gid=0)
+00:00:03.280 I applist: contenuto di / -> adm app_tmp data dev eap_user eap_vsh hdd host hostapp mini-syscore.elf mnt preinst preinst2 safemode.elf SceSysAvControl.elf system system_data system_ex system_tmp update usb user 
+00:00:03.282 I appinst: LoadModuleInternal(APP_INST_UTIL) = 0x00000000
+00:00:03.283 I appinst: Initialize = 0x00000000
+00:00:03.283 I appinst: pronto (elenco NON disponibile)
+00:00:03.283 I applist: AppInstUtil elenca 0 titoli
+00:00:03.283 I applist: /user/app aperta
+00:00:03.284 I applist: /user/app -> 9 titoli
+00:00:03.284 E applist: opendir(/mnt/ext0/user/app) fallita, errno=2
+00:00:03.284 E applist: opendir(/mnt/ext1/user/app) fallita, errno=2
+00:00:03.323 I appinst: CUSA00223 -> rc 0x00000000 exists 0
+00:00:03.324 I appinst: CUSA00552 -> rc 0x00000000 exists 0
+00:00:03.324 I appinst: CUSA31873 -> rc 0x00000000 exists 0
+00:00:03.324 I appinst: CUSA00021 -> rc 0x00000000 exists 0
+00:00:03.325 I appinst: CUSA07820 -> rc 0x00000000 exists 0
+00:00:03.325 I applist: totale 14 titoli
+00:00:03.328 I icone: 9 lette in questa scansione (14 in archivio)
+00:00:03.329 I rejail: rejail_multi() -> 0
+00:00:03.330 I config: CUSA07820 -> /data/GnmScale/config-CUSA07820.ini
+00:00:03.330 I ui: 14 giochi, selezionato CUSA07820
+00:00:03.330 I main: plugins.ini = [CUSA03041] /data/GoldHEN/plugins/gnmscale_plugin.prx  [CUSA00223] /data/GoldHEN/plugins/gnmscale_plugin.prx  [CUSA00552] /data/GoldHEN/plugins/gnmscale_plugin.prx  [CUSA31873] /data/GoldHEN/plugins/gnmscale_plugin.prx  [CUSA00021] /data/GoldHEN/plugins/gnmscale_plugin.prx  [CUSA02320] /data/GoldHEN/plugins/gnmscale_plugin.prx  [CUSA07820] /data/GoldHEN/plugins/gnmscale_plugin.prx  [CUSA10237] /data/GoldHEN/plugins/gnmscale_plugin.prx  [CUSA11456] /data/GoldHEN/plugins/gnmscale_plugin.p
+00:00:03.353 I goldhen: /data/GoldHEN -> plugins/ config.ini(8) UPDATE/ cheats/ stats/ patches/ git/ tmp/ plugins.ini(8) plugins.ini.bak(8) 
+00:00:03.353 I goldhen: /data/GoldHEN/plugins -> gnmscale_plugin.prx(2240) 
+00:00:03.354 I goldhen: /data/GnmScale -> app.log(8) installed.txt(8) gnmscale_plugin.prx(2240) models/ reshade/ app.prev.log(152) config-CUSA03041.ini(32) config.ini(32) games.txt(8) gnmscale.log(1664) profiles/ benchmark.txt(8) gnmscale.prev.log(5888) config-CUSA00223.ini(32) config-CUSA00552.ini(32) config-CUSA31873.ini(32) config-CUSA00021.ini(32) config-CUSA02320.ini(32) config-CUSA07820.ini(32) 
+00:00:03.354 I main: video...
+00:00:03.354 I video: sceVideoOutOpen(user=309309503, bus=0)...
+00:00:03.355 I video: handle 1309737216
+00:00:03.355 I video: 16 MiB di scanout, 16 MiB di lavoro
+00:00:03.362 I video: pronto 1920x1080
+00:00:03.362 I main: video ok
+00:00:03.362 I main: controller ok
+00:00:03.447 I main: entro nel loop
+00:00:03.541 I reshade: compilo 0 effetti (1 cartelle) x 5 risoluzioni da /data/GnmScale/reshade/Shaders
+00:00:03.541 I reshade: fine, 0 compilati, 0 aggiornati, 0 falliti in 0 s
+00:00:04.955 I config: CUSA31873 -> /data/GnmScale/config-CUSA31873.ini
+00:00:05.500 I config: CUSA11456 -> /data/GnmScale/config-CUSA11456.ini
+00:00:05.941 I config: CUSA10237 -> /data/GnmScale/config-CUSA10237.ini
+00:00:07.001 I config: CUSA03041 -> /data/GnmScale/config-CUSA03041.ini
+00:00:25.517 I reshade: 0 effetti, 0 tecniche
+00:00:31.399 I [bench] avvio: velocita', modello -1, flow 35, 1920x1080, HUD 1, 30 coppie, barriere 0
+00:00:31.399 I [gpumem] disponibile: flessibile 408 MiB (rc 0x00000000) | diretta 4574 MiB @ 0x2200000 (rc 0x00000000) | diretta totale 4608 MiB
+00:00:31.399 I [bench] memoria diretta libera 4574 MiB, flessibile 408 MiB
+00:00:31.399 I [gpumem] onion: 8 MiB a 0x40000000 (fisica 0x11f800000, WB_ONION)
+00:00:31.402 I [gpumem] garlic: 56 MiB a 0x40800000 (fisica 0x119000000, WC_GARLIC)
+00:00:31.412 I [gpumem] fg: 48 MiB a 0x44000000 (fisica 0x11c800000, WC_GARLIC)
+00:00:31.422 I [bench] coda di calcolo: pipe 6 coda 7, vqid 56
+00:00:31.614 I [sb] /data/GnmScale/models/fbfg-lite5/luma.sb: pgm 00000000:004005F4 rsrc1 002C00C5 rsrc2 00000986 thr 8x8x1
+00:00:31.614 I [sb]    vgpr 24 sgpr 32 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.614 I [sb]    codice 812 byte @ 0x4005f400: BE800303 BE830380 C0840300 D2860003
+00:00:31.614 I [sb] /data/GnmScale/models/fbfg-lite5/down.sb: pgm 00000000:004005F8 rsrc1 002C0082 rsrc2 00000B86 thr 8x8x1
+00:00:31.614 I [sb]    vgpr 12 sgpr 24 | scratch_en 0 user_sgpr 3 tgid 111 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.614 I [sb]    codice 364 byte @ 0x4005f800: BE800303 BE830380 C0840300 BF8CC07F
+00:00:31.614 I [sb] /data/GnmScale/models/fbfg-lite5/me.sb: pgm 00000000:004005FA rsrc1 002C02CF rsrc2 00008086 thr 64x1x1
+00:00:31.614 I [sb]    vgpr 64 sgpr 96 | scratch_en 0 user_sgpr 3 tgid 100 tg_size 0 lds 1 granuli (512 byte) | scratch/thread 0 dword
+00:00:31.614 I [sb]    codice 10892 byte @ 0x4005fa00: BE800303 BE830380 C0820300 BF8CC07F
+00:00:31.615 I [sb] /data/GnmScale/models/fbfg-lite5/clean.sb: pgm 00000000:00400625 rsrc1 002C014F rsrc2 00000086 thr 64x1x1
+00:00:31.615 I [sb]    vgpr 64 sgpr 48 | scratch_en 0 user_sgpr 3 tgid 100 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.615 I [sb]    codice 10680 byte @ 0x40062500: BE800303 BE830380 C0820300 BF8CC07F
+00:00:31.615 I [sb] /data/GnmScale/models/fbfg-lite5/pixfield.sb: pgm 00000000:0040064F rsrc1 002C01CB rsrc2 00000986 thr 8x8x1
+00:00:31.615 I [sb]    vgpr 48 sgpr 64 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.615 I [sb]    codice 3856 byte @ 0x40064f00: BE800303 BE830380 C0840300 D2860001
+00:00:31.615 I [sb] /data/GnmScale/models/fbfg-lite5/stats.sb: pgm 00000000:0040065F rsrc1 002C020B rsrc2 00098006 thr 256x1x1
+00:00:31.615 I [sb]    vgpr 48 sgpr 72 | scratch_en 0 user_sgpr 3 tgid 000 tg_size 0 lds 19 granuli (9728 byte) | scratch/thread 0 dword
+00:00:31.615 I [sb]    codice 14512 byte @ 0x40065f00: BE830380 C0820300 BF8CC07F C2840500
+00:00:31.615 I [sb] /data/GnmScale/models/fbfg-lite5/tfield.sb: pgm 00000000:00400698 rsrc1 002C01C7 rsrc2 00000086 thr 64x1x1
+00:00:31.615 I [sb]    vgpr 32 sgpr 64 | scratch_en 0 user_sgpr 3 tgid 100 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.615 I [sb]    codice 2580 byte @ 0x40069800: BE800303 BE830380 C0820300 BF8CC07F
+00:00:31.615 I [sb] /data/GnmScale/models/fbfg-lite5/select.sb: pgm 00000000:004006A3 rsrc1 002C01CB rsrc2 00000986 thr 8x8x1
+00:00:31.615 I [sb]    vgpr 48 sgpr 64 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.615 I [sb]    codice 2752 byte @ 0x4006a300: BE800303 BE830380 C0840300 D2860001
+00:00:31.615 I [sb] /data/GnmScale/models/fbfg-lite5/synth.sb: pgm 00000000:004006AE rsrc1 002C0186 rsrc2 00018D86 thr 8x8x1
+00:00:31.615 I [sb]    vgpr 28 sgpr 56 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 1 lds 3 granuli (1536 byte) | scratch/thread 0 dword
+00:00:31.615 I [sb]    codice 4024 byte @ 0x4006ae00: 8F038303 8F048304 4A040003 D2460000
+00:00:31.615 I [sb] /data/GnmScale/models/fbfg-lite5/rel.sb: pgm 00000000:004006BE rsrc1 002C0145 rsrc2 00000986 thr 8x8x1
+00:00:31.615 I [sb]    vgpr 24 sgpr 48 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.615 I [sb]    codice 596 byte @ 0x4006be00: BE800303 BE830380 C0840300 8F008300
+00:00:31.615 I [sb] /data/GnmScale/models/fbfg-lite5/hf_tile.sb: pgm 00000000:004006C1 rsrc1 002C0102 rsrc2 00010D86 thr 16x16x1
+00:00:31.615 I [sb]    vgpr 12 sgpr 40 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 1 lds 2 granuli (1024 byte) | scratch/thread 0 dword
+00:00:31.615 I [sb]    codice 696 byte @ 0x4006c100: BE800303 BE830380 C0840300 BF8CC07F
+00:00:31.615 I [sb] /data/GnmScale/models/fbfg-lite5/hf_score.sb: pgm 00000000:004006C4 rsrc1 002C0208 rsrc2 00040D86 thr 8x16x1
+00:00:31.615 I [sb]    vgpr 36 sgpr 72 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 1 lds 8 granuli (4096 byte) | scratch/thread 0 dword
+00:00:31.615 I [sb]    codice 6052 byte @ 0x4006c400: BE800303 BE830380 C0840300 8705FF05
+00:00:31.616 I [sb] /data/GnmScale/models/fbfg-lite5/hf_alpha.sb: pgm 00000000:004006DC rsrc1 002C00C3 rsrc2 00040D86 thr 16x16x1
+00:00:31.616 I [sb]    vgpr 16 sgpr 32 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 1 lds 8 granuli (4096 byte) | scratch/thread 0 dword
+00:00:31.616 I [sb]    codice 3128 byte @ 0x4006dc00: BE800303 BE830380 C0840300 BF8CC07F
+00:00:31.616 I [sb] /data/GnmScale/models/fbfg-lite5/hf_pull.sb: pgm 00000000:004006E9 rsrc1 002C0106 rsrc2 00000986 thr 8x8x1
+00:00:31.616 I [sb]    vgpr 28 sgpr 40 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.616 I [sb]    codice 1956 byte @ 0x4006e900: BE800303 BE830380 C0840300 D2860003
+00:00:31.616 I [sb] /data/GnmScale/models/fbfg-lite5/hf_push.sb: pgm 00000000:004006F1 rsrc1 002C00C5 rsrc2 00000986 thr 8x8x1
+00:00:31.616 I [sb]    vgpr 24 sgpr 32 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.616 I [sb]    codice 532 byte @ 0x4006f100: BE800303 BE830380 C0840300 D2860001
+00:00:31.616 I [sb] /data/GnmScale/models/fbfg-lite5/hf_compose.sb: pgm 00000000:004006F4 rsrc1 002C0186 rsrc2 00000986 thr 8x8x1
+00:00:31.616 I [sb]    vgpr 28 sgpr 56 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.616 I [sb]    codice 2172 byte @ 0x4006f400: BE800303 BE830380 C0840300 D2860003
+00:00:31.616 I [sb] /data/GnmScale/models/fbfg-lite5/luma_hl.sb: pgm 00000000:004006FD rsrc1 002C0145 rsrc2 00000986 thr 8x8x1
+00:00:31.616 I [sb]    vgpr 24 sgpr 48 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.616 I [sb]    codice 2076 byte @ 0x4006fd00: BE800303 BE830380 C0840300 D2860003
+00:00:31.616 I [sb] /data/GnmScale/models/fbfg-lite5/synth_hl.sb: pgm 00000000:00400706 rsrc1 002C0186 rsrc2 00018D86 thr 8x8x1
+00:00:31.616 I [sb]    vgpr 28 sgpr 56 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 1 lds 3 granuli (1536 byte) | scratch/thread 0 dword
+00:00:31.616 I [sb]    codice 6156 byte @ 0x40070600: 8F038303 8F048304 4A040003 D2460000
+00:00:31.616 I [sb] /data/GnmScale/models/fbfg-lite5/hf_zblk.sb: pgm 00000000:0040071F rsrc1 002C00C2 rsrc2 00000986 thr 8x8x1
+00:00:31.616 I [sb]    vgpr 12 sgpr 32 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.616 I [sb]    codice 864 byte @ 0x40071f00: BE800303 BE830380 C0840300 D2860003
+00:00:31.616 I [sb] /data/GnmScale/models/fbfg-lite5/hf_zone.sb: pgm 00000000:00400723 rsrc1 002C0184 rsrc2 00000986 thr 8x8x1
+00:00:31.616 I [sb]    vgpr 20 sgpr 56 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.616 I [sb]    codice 4488 byte @ 0x40072300: BE800303 BE830380 C0840300 D2860001
+00:00:31.616 I [fg] FBFG Lite v5 da /data/GnmScale/models/fbfg-lite5: 20 kernel, nessuna rete ne' pesi (stima del moto a blocchi bidirezionale, sintesi con le occlusioni), HUDFix si
+00:00:31.619 I [fg] FBFG Lite v5 1920x1080, flow scale 35% -> luminanza 672x376, 6 livelli, HUDFix no (riempimento 1/4), 37 tensori: 9805 KiB su 49152
+00:00:31.619 I [fg] FBFG Lite v5 dispatch 0 luma: gruppi 84x47x1, VGPR 24
+00:00:31.619 I [fg] FBFG Lite v5 dispatch 1 luma: gruppi 84x47x1, VGPR 24
+00:00:31.619 I [fg] FBFG Lite v5 dispatch 2 down: gruppi 42x24x2, VGPR 12
+00:00:31.619 I [fg] FBFG Lite v5 dispatch 3 down: gruppi 21x12x2, VGPR 12
+00:00:31.725 I [sb] /data/GnmScale/models/fbfg-lite4/luma.sb: pgm 00000000:004005F4 rsrc1 002C00C5 rsrc2 00000986 thr 8x8x1
+00:00:31.725 I [sb]    vgpr 24 sgpr 32 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.725 I [sb]    codice 812 byte @ 0x4005f400: BE800303 BE830380 C0840300 D2860003
+00:00:31.725 I [sb] /data/GnmScale/models/fbfg-lite4/down.sb: pgm 00000000:004005F8 rsrc1 002C0082 rsrc2 00000B86 thr 8x8x1
+00:00:31.725 I [sb]    vgpr 12 sgpr 24 | scratch_en 0 user_sgpr 3 tgid 111 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.725 I [sb]    codice 364 byte @ 0x4005f800: BE800303 BE830380 C0840300 BF8CC07F
+00:00:31.725 I [sb] /data/GnmScale/models/fbfg-lite4/me.sb: pgm 00000000:004005FA rsrc1 002C02CF rsrc2 00008086 thr 64x1x1
+00:00:31.725 I [sb]    vgpr 64 sgpr 96 | scratch_en 0 user_sgpr 3 tgid 100 tg_size 0 lds 1 granuli (512 byte) | scratch/thread 0 dword
+00:00:31.725 I [sb]    codice 10892 byte @ 0x4005fa00: BE800303 BE830380 C0820300 BF8CC07F
+00:00:31.725 I [sb] /data/GnmScale/models/fbfg-lite4/clean.sb: pgm 00000000:00400625 rsrc1 002C014F rsrc2 00000086 thr 64x1x1
+00:00:31.725 I [sb]    vgpr 64 sgpr 48 | scratch_en 0 user_sgpr 3 tgid 100 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.725 I [sb]    codice 10680 byte @ 0x40062500: BE800303 BE830380 C0820300 BF8CC07F
+00:00:31.726 I [sb] /data/GnmScale/models/fbfg-lite4/pixfield.sb: pgm 00000000:0040064F rsrc1 002C01CB rsrc2 00000986 thr 8x8x1
+00:00:31.726 I [sb]    vgpr 48 sgpr 64 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.726 I [sb]    codice 3148 byte @ 0x40064f00: BE800303 BE830380 C0840300 D2860001
+00:00:31.726 I [sb] /data/GnmScale/models/fbfg-lite4/stats.sb: pgm 00000000:0040065C rsrc1 002C020B rsrc2 00098006 thr 256x1x1
+00:00:31.726 I [sb]    vgpr 48 sgpr 72 | scratch_en 0 user_sgpr 3 tgid 000 tg_size 0 lds 19 granuli (9728 byte) | scratch/thread 0 dword
+00:00:31.726 I [sb]    codice 14512 byte @ 0x40065c00: BE830380 C0820300 BF8CC07F C2840500
+00:00:31.726 I [sb] /data/GnmScale/models/fbfg-lite4/tfield.sb: pgm 00000000:00400695 rsrc1 002C01C7 rsrc2 00000086 thr 64x1x1
+00:00:31.726 I [sb]    vgpr 32 sgpr 64 | scratch_en 0 user_sgpr 3 tgid 100 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.726 I [sb]    codice 2580 byte @ 0x40069500: BE800303 BE830380 C0820300 BF8CC07F
+00:00:31.726 I [sb] /data/GnmScale/models/fbfg-lite4/select.sb: pgm 00000000:004006A0 rsrc1 002C01CB rsrc2 00000986 thr 8x8x1
+00:00:31.726 I [sb]    vgpr 48 sgpr 64 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.726 I [sb]    codice 2628 byte @ 0x4006a000: BE800303 BE830380 C0840300 D2860001
+00:00:31.726 I [sb] /data/GnmScale/models/fbfg-lite4/synth.sb: pgm 00000000:004006AB rsrc1 002C0186 rsrc2 00010D86 thr 8x8x1
+00:00:31.726 I [sb]    vgpr 28 sgpr 56 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 1 lds 2 granuli (1024 byte) | scratch/thread 0 dword
+00:00:31.726 I [sb]    codice 2984 byte @ 0x4006ab00: 8F038303 8F048304 4A040003 D2460000
+00:00:31.726 I [sb] /data/GnmScale/models/fbfg-lite4/rel.sb: pgm 00000000:004006B7 rsrc1 002C0145 rsrc2 00000986 thr 8x8x1
+00:00:31.726 I [sb]    vgpr 24 sgpr 48 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.726 I [sb]    codice 596 byte @ 0x4006b700: BE800303 BE830380 C0840300 8F008300
+00:00:31.726 I [sb] /data/GnmScale/models/fbfg-lite4/hf_tile.sb: pgm 00000000:004006BA rsrc1 002C0102 rsrc2 00010D86 thr 16x16x1
+00:00:31.726 I [sb]    vgpr 12 sgpr 40 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 1 lds 2 granuli (1024 byte) | scratch/thread 0 dword
+00:00:31.726 I [sb]    codice 696 byte @ 0x4006ba00: BE800303 BE830380 C0840300 BF8CC07F
+00:00:31.726 I [sb] /data/GnmScale/models/fbfg-lite4/hf_score.sb: pgm 00000000:004006BD rsrc1 002C0208 rsrc2 00040D86 thr 8x16x1
+00:00:31.726 I [sb]    vgpr 36 sgpr 72 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 1 lds 8 granuli (4096 byte) | scratch/thread 0 dword
+00:00:31.726 I [sb]    codice 6052 byte @ 0x4006bd00: BE800303 BE830380 C0840300 8705FF05
+00:00:31.726 I [sb] /data/GnmScale/models/fbfg-lite4/hf_alpha.sb: pgm 00000000:004006D5 rsrc1 002C00C3 rsrc2 00040D86 thr 16x16x1
+00:00:31.726 I [sb]    vgpr 16 sgpr 32 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 1 lds 8 granuli (4096 byte) | scratch/thread 0 dword
+00:00:31.726 I [sb]    codice 3128 byte @ 0x4006d500: BE800303 BE830380 C0840300 BF8CC07F
+00:00:31.727 I [sb] /data/GnmScale/models/fbfg-lite4/hf_pull.sb: pgm 00000000:004006E2 rsrc1 002C0106 rsrc2 00000986 thr 8x8x1
+00:00:31.727 I [sb]    vgpr 28 sgpr 40 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.727 I [sb]    codice 1956 byte @ 0x4006e200: BE800303 BE830380 C0840300 D2860003
+00:00:31.727 I [sb] /data/GnmScale/models/fbfg-lite4/hf_push.sb: pgm 00000000:004006EA rsrc1 002C00C5 rsrc2 00000986 thr 8x8x1
+00:00:31.727 I [sb]    vgpr 24 sgpr 32 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.727 I [sb]    codice 532 byte @ 0x4006ea00: BE800303 BE830380 C0840300 D2860001
+00:00:31.727 I [sb] /data/GnmScale/models/fbfg-lite4/hf_compose.sb: pgm 00000000:004006ED rsrc1 002C0186 rsrc2 00000986 thr 8x8x1
+00:00:31.727 I [sb]    vgpr 28 sgpr 56 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.727 I [sb]    codice 2172 byte @ 0x4006ed00: BE800303 BE830380 C0840300 D2860003
+00:00:31.727 I [sb] /data/GnmScale/models/fbfg-lite4/luma_hl.sb: pgm 00000000:004006F6 rsrc1 002C0145 rsrc2 00000986 thr 8x8x1
+00:00:31.727 I [sb]    vgpr 24 sgpr 48 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.727 I [sb]    codice 2076 byte @ 0x4006f600: BE800303 BE830380 C0840300 D2860003
+00:00:31.727 I [sb] /data/GnmScale/models/fbfg-lite4/synth_hl.sb: pgm 00000000:004006FF rsrc1 002C0186 rsrc2 00010D86 thr 8x8x1
+00:00:31.727 I [sb]    vgpr 28 sgpr 56 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 1 lds 2 granuli (1024 byte) | scratch/thread 0 dword
+00:00:31.727 I [sb]    codice 4856 byte @ 0x4006ff00: 8F038303 8F048304 4A040003 D2460000
+00:00:31.727 I [sb] /data/GnmScale/models/fbfg-lite4/hf_zblk.sb: pgm 00000000:00400712 rsrc1 002C00C2 rsrc2 00000986 thr 8x8x1
+00:00:31.727 I [sb]    vgpr 12 sgpr 32 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.727 I [sb]    codice 864 byte @ 0x40071200: BE800303 BE830380 C0840300 D2860003
+00:00:31.727 I [sb] /data/GnmScale/models/fbfg-lite4/hf_zone.sb: pgm 00000000:00400716 rsrc1 002C0184 rsrc2 00000986 thr 8x8x1
+00:00:31.727 I [sb]    vgpr 20 sgpr 56 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.727 I [sb]    codice 4488 byte @ 0x40071600: BE800303 BE830380 C0840300 D2860001
+00:00:31.727 I [fg] FBFG Lite v4 da /data/GnmScale/models/fbfg-lite4: 20 kernel, nessuna rete ne' pesi (stima del moto a blocchi bidirezionale, sintesi con le occlusioni), HUDFix si
+00:00:31.729 I [fg] FBFG Lite v4 1920x1080, flow scale 35% -> luminanza 672x376, 6 livelli, HUDFix no (riempimento 1/4), 37 tensori: 9805 KiB su 49152
+00:00:31.835 I [sb] /data/GnmScale/models/fbfg-lite4p/luma.sb: pgm 00000000:004005F4 rsrc1 002C00C5 rsrc2 00000986 thr 8x8x1
+00:00:31.835 I [sb]    vgpr 24 sgpr 32 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.835 I [sb]    codice 812 byte @ 0x4005f400: BE800303 BE830380 C0840300 D2860003
+00:00:31.835 I [sb] /data/GnmScale/models/fbfg-lite4p/down.sb: pgm 00000000:004005F8 rsrc1 002C0082 rsrc2 00000B86 thr 8x8x1
+00:00:31.835 I [sb]    vgpr 12 sgpr 24 | scratch_en 0 user_sgpr 3 tgid 111 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.835 I [sb]    codice 364 byte @ 0x4005f800: BE800303 BE830380 C0840300 BF8CC07F
+00:00:31.835 I [sb] /data/GnmScale/models/fbfg-lite4p/me.sb: pgm 00000000:004005FA rsrc1 002C02CF rsrc2 00008086 thr 64x1x1
+00:00:31.835 I [sb]    vgpr 64 sgpr 96 | scratch_en 0 user_sgpr 3 tgid 100 tg_size 0 lds 1 granuli (512 byte) | scratch/thread 0 dword
+00:00:31.835 I [sb]    codice 10892 byte @ 0x4005fa00: BE800303 BE830380 C0820300 BF8CC07F
+00:00:31.835 I [sb] /data/GnmScale/models/fbfg-lite4p/clean.sb: pgm 00000000:00400625 rsrc1 002C014F rsrc2 00000086 thr 64x1x1
+00:00:31.835 I [sb]    vgpr 64 sgpr 48 | scratch_en 0 user_sgpr 3 tgid 100 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.835 I [sb]    codice 10680 byte @ 0x40062500: BE800303 BE830380 C0820300 BF8CC07F
+00:00:31.835 I [sb] /data/GnmScale/models/fbfg-lite4p/pixfield.sb: pgm 00000000:0040064F rsrc1 002C01CB rsrc2 00000986 thr 8x8x1
+00:00:31.835 I [sb]    vgpr 48 sgpr 64 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.835 I [sb]    codice 2860 byte @ 0x40064f00: BE800303 BE830380 C0840300 D2860001
+00:00:31.835 I [sb] /data/GnmScale/models/fbfg-lite4p/stats.sb: pgm 00000000:0040065B rsrc1 002C020B rsrc2 00098006 thr 256x1x1
+00:00:31.835 I [sb]    vgpr 48 sgpr 72 | scratch_en 0 user_sgpr 3 tgid 000 tg_size 0 lds 19 granuli (9728 byte) | scratch/thread 0 dword
+00:00:31.835 I [sb]    codice 14512 byte @ 0x40065b00: BE830380 C0820300 BF8CC07F C2840500
+00:00:31.836 I [sb] /data/GnmScale/models/fbfg-lite4p/tfield.sb: pgm 00000000:00400694 rsrc1 002C01C7 rsrc2 00000086 thr 64x1x1
+00:00:31.836 I [sb]    vgpr 32 sgpr 64 | scratch_en 0 user_sgpr 3 tgid 100 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.836 I [sb]    codice 2580 byte @ 0x40069400: BE800303 BE830380 C0820300 BF8CC07F
+00:00:31.836 I [sb] /data/GnmScale/models/fbfg-lite4p/select.sb: pgm 00000000:0040069F rsrc1 002C01C8 rsrc2 00000986 thr 8x8x1
+00:00:31.836 I [sb]    vgpr 36 sgpr 64 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.836 I [sb]    codice 2096 byte @ 0x40069f00: BE800303 BE830380 C0840300 D2860003
+00:00:31.836 I [sb] /data/GnmScale/models/fbfg-lite4p/synth.sb: pgm 00000000:004006A8 rsrc1 002C0186 rsrc2 00018D86 thr 8x8x1
+00:00:31.836 I [sb]    vgpr 28 sgpr 56 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 1 lds 3 granuli (1536 byte) | scratch/thread 0 dword
+00:00:31.836 I [sb]    codice 3992 byte @ 0x4006a800: 8F038303 8F048304 4A040003 D2460000
+00:00:31.836 I [sb] /data/GnmScale/models/fbfg-lite4p/rel.sb: pgm 00000000:004006B8 rsrc1 002C0145 rsrc2 00000986 thr 8x8x1
+00:00:31.836 I [sb]    vgpr 24 sgpr 48 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.836 I [sb]    codice 596 byte @ 0x4006b800: BE800303 BE830380 C0840300 8F008300
+00:00:31.836 I [sb] /data/GnmScale/models/fbfg-lite4p/hf_tile.sb: pgm 00000000:004006BB rsrc1 002C0102 rsrc2 00010D86 thr 16x16x1
+00:00:31.836 I [sb]    vgpr 12 sgpr 40 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 1 lds 2 granuli (1024 byte) | scratch/thread 0 dword
+00:00:31.836 I [sb]    codice 696 byte @ 0x4006bb00: BE800303 BE830380 C0840300 BF8CC07F
+00:00:31.836 I [sb] /data/GnmScale/models/fbfg-lite4p/hf_score.sb: pgm 00000000:004006BE rsrc1 002C0208 rsrc2 00040D86 thr 8x16x1
+00:00:31.836 I [sb]    vgpr 36 sgpr 72 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 1 lds 8 granuli (4096 byte) | scratch/thread 0 dword
+00:00:31.836 I [sb]    codice 6052 byte @ 0x4006be00: BE800303 BE830380 C0840300 8705FF05
+00:00:31.836 I [sb] /data/GnmScale/models/fbfg-lite4p/hf_alpha.sb: pgm 00000000:004006D6 rsrc1 002C00C3 rsrc2 00040D86 thr 16x16x1
+00:00:31.836 I [sb]    vgpr 16 sgpr 32 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 1 lds 8 granuli (4096 byte) | scratch/thread 0 dword
+00:00:31.836 I [sb]    codice 3128 byte @ 0x4006d600: BE800303 BE830380 C0840300 BF8CC07F
+00:00:31.836 I [sb] /data/GnmScale/models/fbfg-lite4p/hf_pull.sb: pgm 00000000:004006E3 rsrc1 002C0106 rsrc2 00000986 thr 8x8x1
+00:00:31.836 I [sb]    vgpr 28 sgpr 40 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.836 I [sb]    codice 1956 byte @ 0x4006e300: BE800303 BE830380 C0840300 D2860003
+00:00:31.836 I [sb] /data/GnmScale/models/fbfg-lite4p/hf_push.sb: pgm 00000000:004006EB rsrc1 002C00C5 rsrc2 00000986 thr 8x8x1
+00:00:31.836 I [sb]    vgpr 24 sgpr 32 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.836 I [sb]    codice 532 byte @ 0x4006eb00: BE800303 BE830380 C0840300 D2860001
+00:00:31.836 I [sb] /data/GnmScale/models/fbfg-lite4p/hf_compose.sb: pgm 00000000:004006EE rsrc1 002C0186 rsrc2 00000986 thr 8x8x1
+00:00:31.837 I [sb]    vgpr 28 sgpr 56 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.837 I [sb]    codice 2172 byte @ 0x4006ee00: BE800303 BE830380 C0840300 D2860003
+00:00:31.837 I [sb] /data/GnmScale/models/fbfg-lite4p/luma_hl.sb: pgm 00000000:004006F7 rsrc1 002C0145 rsrc2 00000986 thr 8x8x1
+00:00:31.837 I [sb]    vgpr 24 sgpr 48 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.837 I [sb]    codice 2076 byte @ 0x4006f700: BE800303 BE830380 C0840300 D2860003
+00:00:31.837 I [sb] /data/GnmScale/models/fbfg-lite4p/synth_hl.sb: pgm 00000000:00400700 rsrc1 002C0186 rsrc2 00018D86 thr 8x8x1
+00:00:31.837 I [sb]    vgpr 28 sgpr 56 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 1 lds 3 granuli (1536 byte) | scratch/thread 0 dword
+00:00:31.837 I [sb]    codice 6148 byte @ 0x40070000: 8F038303 8F048304 4A040003 D2460000
+00:00:31.837 I [sb] /data/GnmScale/models/fbfg-lite4p/hf_zblk.sb: pgm 00000000:00400719 rsrc1 002C00C2 rsrc2 00000986 thr 8x8x1
+00:00:31.837 I [sb]    vgpr 12 sgpr 32 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.837 I [sb]    codice 864 byte @ 0x40071900: BE800303 BE830380 C0840300 D2860003
+00:00:31.837 I [sb] /data/GnmScale/models/fbfg-lite4p/hf_zone.sb: pgm 00000000:0040071D rsrc1 002C0184 rsrc2 00000986 thr 8x8x1
+00:00:31.837 I [sb]    vgpr 20 sgpr 56 | scratch_en 0 user_sgpr 3 tgid 110 tg_size 0 lds 0 granuli (0 byte) | scratch/thread 0 dword
+00:00:31.837 I [sb]    codice 4488 byte @ 0x40071d00: BE800303 BE830380 C0840300 D2860001
+00:00:31.837 I [fg] FBFG Lite v4 Performance da /data/GnmScale/models/fbfg-lite4p: 20 kernel, nessuna rete ne' pesi (stima del moto a blocchi bidirezionale, sintesi con le occlusioni), HUDFix si
+00:00:31.839 I [fg] FBFG Lite v4 Performance 1920x1080, flow scale 35% -> luminanza 672x376, 6 livelli, HUDFix no (riempimento 1/4), 36 tensori: 9772 KiB su 49152
+00:00:31.931 I [bench] coda di calcolo 56 smappata (0x00000001)
+00:00:31.992 I [bench] fine

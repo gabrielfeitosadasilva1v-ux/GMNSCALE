@@ -1,0 +1,471 @@
+
+=== GnmScale benchmark frame generation: velocita', 2026-11-05 23:03, 1920x1080, HUD si, 30 coppie, sintesi bilineare ===
+FBFG Lite v5 flow  35%  coppia 2.02 ms + generato 1.15 ms = 3.17 ms (min 3.07, max 3.51) | 24 + 3 dispatch | tensori 9.6 MiB
+FBFG Lite v4 flow  35%  coppia 1.99 ms + generato 1.14 ms = 3.13 ms (min 3.04, max 3.50) | 24 + 3 dispatch | tensori 9.6 MiB
+FBFG Lite v4 Performance flow  35%  coppia 2.00 ms + generato 0.76 ms = 2.76 ms (min 2.68, max 3.10) | 24 + 3 dispatch | tensori 9.5 MiB
+
+=== GnmScale benchmark frame generation: velocita', 2026-11-11 12:38, 1920x1080, HUD si, 30 coppie, sintesi bilineare ===
+FBFG Lite v5 flow  35%  coppia 2.03 ms + generato 1.15 ms = 3.18 ms (min 3.08, max 3.51) | 24 + 3 dispatch | tensori 9.6 MiB
+FBFG Lite v4 flow  35%  coppia 1.99 ms + generato 1.16 ms = 3.15 ms (min 3.03, max 3.49) | 24 + 3 dispatch | tensori 9.6 MiB
+FBFG Lite v4 Performance flow  35%  coppia 1.99 ms + generato 0.77 ms = 2.76 ms (min 2.67, max 3.05) | 24 + 3 dispatch | tensori 9.5 MiB
+
+=== GnmScale benchmark frame generation: velocita', 2026-11-12 23:50, 1920x1080, HUD si, 30 coppie, sintesi bilineare ===
+FBFG Lite v5 flow  35%  coppia 2.00 ms + generato 1.15 ms = 3.15 ms (min 3.06, max 3.51) | 24 + 3 dispatch | tensori 9.6 MiB
+FBFG Lite v4 flow  35%  coppia 1.99 ms + generato 1.16 ms = 3.15 ms (min 3.04, max 3.50) | 24 + 3 dispatch | tensori 9.6 MiB
+FBFG Lite v4 Performance flow  35%  coppia 1.99 ms + generato 0.76 ms = 2.75 ms (min 2.67, max 3.08) | 24 + 3 dispatch | tensori 9.5 MiB
+
+=== GnmScale benchmark frame generation: velocita', 2026-11-12 23:52, 1920x1080, HUD si, 30 coppie, sintesi bilineare ===
+FBFG Lite v5 flow  35%  coppia 2.01 ms + generato 1.16 ms = 3.17 ms (min 3.05, max 3.52) | 24 + 3 dispatch | tensori 9.6 MiB
+FBFG Lite v4 flow  35%  coppia 1.99 ms + generato 1.17 ms = 3.16 ms (min 3.03, max 3.54) | 24 + 3 dispatch | tensori 9.6 MiB
+FBFG Lite v4 Performance flow  35%  coppia 1.99 ms + generato 0.76 ms = 2.76 ms (min 2.66, max 3.12) | 24 + 3 dispatch | tensori 9.5 MiB
+
+=== GnmScale benchmark frame generation: velocita', 2026-11-12 23:52, 1920x1080, HUD si, 30 coppie, sintesi bilineare ===
+FBFG Lite v5 flow  35%  coppia 1.99 ms + generato 1.18 ms = 3.16 ms (min 3.04, max 3.50) | 24 + 3 dispatch | tensori 9.6 MiB
+FBFG Lite v4 flow  35%  coppia 2.00 ms + generato 1.16 ms = 3.15 ms (min 3.04, max 3.48) | 24 + 3 dispatch | tensori 9.6 MiB
+FBFG Lite v4 Performance flow  35%  coppia 1.99 ms + generato 0.76 ms = 2.76 ms (min 2.66, max 3.11) | 24 + 3 dispatch | tensori 9.5 MiB
+
+=== GnmScale benchmark frame generation: velocita', 2026-11-15 03:36, 1920x1080, HUD si, 30 coppie, sintesi bilineare ===
+FBFG Lite v5 flow  35%  coppia 2.02 ms + generato 1.16 ms = 3.18 ms (min 3.07, max 3.50) | 24 + 3 dispatch | tensori 9.6 MiB
+FBFG Lite v4 flow  35%  coppia 2.00 ms + generato 1.16 ms = 3.16 ms (min 3.06, max 3.53) | 24 + 3 dispatch | tensori 9.6 MiB
+FBFG Lite v4 Performance flow  35%  coppia 2.00 ms + generato 0.77 ms = 2.77 ms (min 2.68, max 3.12) | 24 + 3 dispatch | tensori 9.5 MiB
+
+=== GnmScale benchmark frame generation: velocita', 2026-11-18 22:45, 1920x1080, HUD si, 30 coppie, sintesi bilineare ===
+FBFG Lite v5 flow  35%  coppia 1.96 ms + generato 1.14 ms = 3.10 ms (min 3.05, max 3.23) | 24 + 3 dispatch | tensori 9.6 MiB
+FBFG Lite v4 flow  35%  coppia 1.96 ms + generato 1.14 ms = 3.09 ms (min 3.05, max 3.20) | 24 + 3 dispatch | tensori 9.6 MiB
+FBFG Lite v4 Performance flow  35%  coppia 1.94 ms + generato 0.77 ms = 2.71 ms (min 2.68, max 2.79) | 24 + 3 dispatch | tensori 9.5 MiB
+
+=== GnmScale benchmark frame generation: qualita', 2026-12-15 16:57, 1920x1080, HUD si, 30 coppie, sintesi bilineare ===
+FBFG Lite v5 flow  35%  PSNR 37.41 dB (HUD 28.28, resto 40.70) | media dei fotogrammi 22.81 (HUD 30.89)
+FBFG Lite v4 flow  35%  PSNR 37.57 dB (HUD 29.25, resto 40.07) | media dei fotogrammi 22.81 (HUD 30.89)
+FBFG Lite v4 Performance flow  35%  PSNR 36.86 dB (HUD 27.73, resto 40.22) | media dei fotogrammi 22.81 (HUD 30.89)
+
+=== GnmScale benchmark frame generation: qualita', 2026-12-15 16:57, 1920x1080, HUD si, 30 coppie, sintesi bilineare ===
+FBFG Lite v5 flow  35%  PSNR 37.41 dB (HUD 28.28, resto 40.70) | media dei fotogrammi 22.81 (HUD 30.89)
+FBFG Lite v4 flow  35%  PSNR 37.57 dB (HUD 29.25, resto 40.07) | media dei fotogrammi 22.81 (HUD 30.89)
+FBFG Lite v4 Performance flow  35%  PSNR 36.86 dB (HUD 27.73, resto 40.22) | media dei fotogrammi 22.81 (HUD 30.89)
+
+=== GnmScale benchmark frame generation: profilo, 2026-12-17 01:52, 1920x1080, HUD si, 30 coppie, sintesi bilineare ===
+FBFG Lite v5 flow  35%  coppia 2.00 ms + generato 1.15 ms = 3.16 ms (min 3.08, max 3.44) | 24 + 3 dispatch | tensori 9.6 MiB
+    me             1.212 ms  x12
+    select         0.585 ms  x1
+    synth          0.529 ms  x1
+    pixfield       0.450 ms  x2
+    luma           0.119 ms  x1
+    clean          0.118 ms  x2
+    rel            0.065 ms  x1
+    down           0.039 ms  x5
+    tfield         0.037 ms  x1
+    stats          0.002 ms  x1
+FBFG Lite v4 flow  35%  coppia 2.00 ms + generato 1.14 ms = 3.14 ms (min 3.06, max 3.50) | 24 + 3 dispatch | tensori 9.6 MiB
+    me             1.201 ms  x12
+    synth          0.792 ms  x1
+    pixfield       0.445 ms  x2
+    select         0.311 ms  x1
+    clean          0.119 ms  x2
+    luma           0.113 ms  x1
+    rel            0.090 ms  x1
+    tfield         0.037 ms  x1
+    down           0.028 ms  x5
+    stats          0.002 ms  x1
+FBFG Lite v4 Performance flow  35%  coppia 1.99 ms + generato 0.78 ms = 2.77 ms (min 2.68, max 3.12) | 24 + 3 dispatch | tensori 9.5 MiB
+    me             1.181 ms  x12
+    synth          0.527 ms  x1
+    pixfield       0.443 ms  x2
+    select         0.225 ms  x1
+    clean          0.119 ms  x2
+    luma           0.116 ms  x1
+    rel            0.100 ms  x1
+    down           0.028 ms  x5
+    tfield         0.026 ms  x1
+    stats          0.001 ms  x1
+
+=== GnmScale benchmark frame generation: velocita', 2026-12-17 13:43, 1920x1080, HUD si, 60 coppie, sintesi bilineare ===
+FBFG Lite v5 flow  35%  coppia 1.97 ms + generato 1.14 ms = 3.11 ms (min 3.06, max 3.24) | 24 + 3 dispatch | tensori 9.6 MiB
+FBFG Lite v4 flow  35%  coppia 1.95 ms + generato 1.14 ms = 3.09 ms (min 3.05, max 3.20) | 24 + 3 dispatch | tensori 9.6 MiB
+FBFG Lite v4 Performance flow  35%  coppia 1.95 ms + generato 0.77 ms = 2.72 ms (min 2.67, max 2.84) | 24 + 3 dispatch | tensori 9.5 MiB
+
+=== GnmScale benchmark frame generation: profilo, 2026-12-17 13:43, 1920x1080, HUD si, 60 coppie, sintesi bilineare ===
+FBFG Lite v5 flow  35%  coppia 1.98 ms + generato 1.14 ms = 3.12 ms (min 3.06, max 3.25) | 24 + 3 dispatch | tensori 9.6 MiB
+    me             1.196 ms  x12
+    select         0.579 ms  x1
+    synth          0.525 ms  x1
+    pixfield       0.453 ms  x2
+    clean          0.120 ms  x2
+    luma           0.113 ms  x1
+    rel            0.068 ms  x1
+    tfield         0.037 ms  x1
+    down           0.028 ms  x5
+    stats          0.001 ms  x1
+FBFG Lite v4 flow  35%  coppia 1.96 ms + generato 1.14 ms = 3.10 ms (min 3.05, max 3.20) | 24 + 3 dispatch | tensori 9.6 MiB
+    me             1.183 ms  x12
+    synth          0.787 ms  x1
+    pixfield       0.449 ms  x2
+    select         0.312 ms  x1
+    clean          0.121 ms  x2
+    luma           0.113 ms  x1
+    rel            0.069 ms  x1
+    tfield         0.037 ms  x1
+    down           0.028 ms  x5
+    stats          0.001 ms  x1
+FBFG Lite v4 Performance flow  35%  coppia 1.96 ms + generato 0.77 ms = 2.73 ms (min 2.68, max 2.83) | 24 + 3 dispatch | tensori 9.5 MiB
+    me             1.184 ms  x12
+    synth          0.513 ms  x1
+    pixfield       0.443 ms  x2
+    select         0.228 ms  x1
+    clean          0.121 ms  x2
+    luma           0.114 ms  x1
+    rel            0.066 ms  x1
+    down           0.028 ms  x5
+    tfield         0.026 ms  x1
+    stats          0.001 ms  x1
+
+=== GnmScale benchmark frame generation: velocita', 2026-12-17 13:43, 1920x1080, HUD si, 60 coppie, sintesi bilineare ===
+FBFG Lite v5 flow  35%  coppia 1.96 ms + generato 1.14 ms = 3.11 ms (min 3.05, max 3.22) | 24 + 3 dispatch | tensori 9.6 MiB
+FBFG Lite v4 flow  35%  coppia 1.96 ms + generato 1.14 ms = 3.09 ms (min 3.04, max 3.25) | 24 + 3 dispatch | tensori 9.6 MiB
+FBFG Lite v4 Performance flow  35%  coppia 1.95 ms + generato 0.77 ms = 2.72 ms (min 2.67, max 2.81) | 24 + 3 dispatch | tensori 9.5 MiB
+
+=== GnmScale benchmark frame generation: profilo, 2026-12-17 13:44, 1920x1080, HUD si, 60 coppie, sintesi bilineare ===
+FBFG Lite v5 flow  35%  coppia 1.98 ms + generato 1.14 ms = 3.12 ms (min 3.07, max 3.22) | 24 + 3 dispatch | tensori 9.6 MiB
+    me             1.196 ms  x12
+    select         0.580 ms  x1
+    synth          0.523 ms  x1
+    pixfield       0.450 ms  x2
+    clean          0.120 ms  x2
+    luma           0.115 ms  x1
+    rel            0.067 ms  x1
+    tfield         0.037 ms  x1
+    down           0.028 ms  x5
+    stats          0.001 ms  x1
+FBFG Lite v4 flow  35%  coppia 1.97 ms + generato 1.14 ms = 3.11 ms (min 3.06, max 3.21) | 24 + 3 dispatch | tensori 9.6 MiB
+    me             1.191 ms  x12
+    synth          0.784 ms  x1
+    pixfield       0.447 ms  x2
+    select         0.312 ms  x1
+    luma           0.120 ms  x1
+    clean          0.120 ms  x2
+    rel            0.065 ms  x1
+    tfield         0.037 ms  x1
+    down           0.028 ms  x5
+    stats          0.001 ms  x1
+FBFG Lite v4 Performance flow  35%  coppia 1.96 ms + generato 0.77 ms = 2.73 ms (min 2.69, max 2.81) | 24 + 3 dispatch | tensori 9.5 MiB
+    me             1.189 ms  x12
+    synth          0.513 ms  x1
+    pixfield       0.441 ms  x2
+    select         0.225 ms  x1
+    luma           0.120 ms  x1
+    clean          0.119 ms  x2
+    rel            0.065 ms  x1
+    down           0.029 ms  x5
+    tfield         0.026 ms  x1
+    stats          0.001 ms  x1
+
+=== GnmScale benchmark frame generation: profilo, 2026-12-17 13:44, 1920x1080, HUD si, 60 coppie, sintesi bilineare ===
+FBFG Lite v5 flow  35%  coppia 1.98 ms + generato 1.14 ms = 3.12 ms (min 3.07, max 3.25) | 24 + 3 dispatch | tensori 9.6 MiB
+    me             1.193 ms  x12
+    select         0.579 ms  x1
+    synth          0.526 ms  x1
+    pixfield       0.454 ms  x2
+    clean          0.121 ms  x2
+    luma           0.117 ms  x1
+    rel            0.066 ms  x1
+    tfield         0.037 ms  x1
+    down           0.028 ms  x5
+    stats          0.001 ms  x1
+FBFG Lite v4 flow  35%  coppia 1.97 ms + generato 1.14 ms = 3.10 ms (min 3.06, max 3.23) | 24 + 3 dispatch | tensori 9.6 MiB
+    me             1.188 ms  x12
+    synth          0.785 ms  x1
+    pixfield       0.448 ms  x2
+    select         0.312 ms  x1
+    clean          0.119 ms  x2
+    luma           0.117 ms  x1
+    rel            0.067 ms  x1
+    tfield         0.037 ms  x1
+    down           0.028 ms  x5
+    stats          0.001 ms  x1
+FBFG Lite v4 Performance flow  35%  coppia 1.96 ms + generato 0.77 ms = 2.73 ms (min 2.69, max 2.84) | 24 + 3 dispatch | tensori 9.5 MiB
+    me             1.189 ms  x12
+    synth          0.513 ms  x1
+    pixfield       0.442 ms  x2
+    select         0.225 ms  x1
+    clean          0.120 ms  x2
+    luma           0.118 ms  x1
+    rel            0.066 ms  x1
+    down           0.028 ms  x5
+    tfield         0.026 ms  x1
+    stats          0.001 ms  x1
+
+=== GnmScale benchmark frame generation: profilo, 2026-12-17 13:44, 1920x1080, HUD si, 60 coppie, sintesi bilineare ===
+FBFG Lite v5 flow  30%  coppia 1.71 ms + generato 0.98 ms = 2.69 ms (min 2.63, max 2.84) | 24 + 3 dispatch | tensori 7.2 MiB
+    me             1.057 ms  x12
+    synth          0.520 ms  x1
+    select         0.428 ms  x1
+    pixfield       0.348 ms  x2
+    luma           0.125 ms  x1
+    clean          0.102 ms  x2
+    rel            0.051 ms  x1
+    tfield         0.030 ms  x1
+    down           0.027 ms  x5
+    stats          0.003 ms  x1
+FBFG Lite v4 flow  30%  coppia 1.69 ms + generato 1.05 ms = 2.75 ms (min 2.69, max 2.82) | 24 + 3 dispatch | tensori 7.2 MiB
+    me             1.039 ms  x12
+    synth          0.783 ms  x1
+    pixfield       0.350 ms  x2
+    select         0.237 ms  x1
+    luma           0.125 ms  x1
+    clean          0.101 ms  x2
+    rel            0.050 ms  x1
+    tfield         0.030 ms  x1
+    down           0.026 ms  x5
+    stats          0.001 ms  x1
+FBFG Lite v4 Performance flow  30%  coppia 1.69 ms + generato 0.71 ms = 2.40 ms (min 2.36, max 2.51) | 24 + 3 dispatch | tensori 7.2 MiB
+    me             1.041 ms  x12
+    synth          0.516 ms  x1
+    pixfield       0.346 ms  x2
+    select         0.166 ms  x1
+    luma           0.126 ms  x1
+    clean          0.101 ms  x2
+    rel            0.050 ms  x1
+    down           0.028 ms  x5
+    tfield         0.025 ms  x1
+    stats          0.002 ms  x1
+
+=== GnmScale benchmark frame generation: profilo, 2026-12-17 13:44, 1920x1080, HUD si, 60 coppie, sintesi bilineare ===
+FBFG Lite v5 flow  25%  coppia 1.46 ms + generato 0.74 ms = 2.20 ms (min 2.13, max 2.30) | 21 + 3 dispatch | tensori 5.0 MiB
+    me             0.927 ms  x10
+    synth          0.520 ms  x1
+    pixfield       0.277 ms  x2
+    select         0.188 ms  x1
+    luma           0.100 ms  x1
+    clean          0.098 ms  x2
+    rel            0.035 ms  x1
+    tfield         0.025 ms  x1
+    down           0.022 ms  x4
+    stats          0.001 ms  x1
+FBFG Lite v4 flow  25%  coppia 1.45 ms + generato 1.00 ms = 2.45 ms (min 2.40, max 2.56) | 21 + 3 dispatch | tensori 5.0 MiB
+    me             0.915 ms  x10
+    synth          0.794 ms  x1
+    pixfield       0.277 ms  x2
+    select         0.183 ms  x1
+    luma           0.102 ms  x1
+    clean          0.095 ms  x2
+    rel            0.036 ms  x1
+    tfield         0.025 ms  x1
+    down           0.021 ms  x4
+    stats          0.002 ms  x1
+FBFG Lite v4 Performance flow  25%  coppia 1.45 ms + generato 0.67 ms = 2.12 ms (min 2.06, max 2.21) | 21 + 3 dispatch | tensori 5.0 MiB
+    me             0.914 ms  x10
+    synth          0.516 ms  x1
+    pixfield       0.277 ms  x2
+    select         0.129 ms  x1
+    luma           0.101 ms  x1
+    clean          0.097 ms  x2
+    rel            0.035 ms  x1
+    tfield         0.024 ms  x1
+    down           0.020 ms  x4
+    stats          0.002 ms  x1
+
+=== GnmScale benchmark frame generation: profilo, 2026-12-17 13:44, 1920x1080, HUD si, 60 coppie, sintesi bilineare ===
+FBFG Lite v5 flow  20%  coppia 1.44 ms + generato 0.70 ms = 2.14 ms (min 2.09, max 2.25) | 21 + 3 dispatch | tensori 3.2 MiB
+    me             0.902 ms  x10
+    synth          0.516 ms  x1
+    pixfield       0.222 ms  x2
+    select         0.153 ms  x1
+    luma           0.151 ms  x1
+    clean          0.117 ms  x2
+    tfield         0.027 ms  x1
+    rel            0.022 ms  x1
+    down           0.020 ms  x4
+    stats          0.002 ms  x1
+FBFG Lite v4 flow  20%  coppia 1.43 ms + generato 0.97 ms = 2.40 ms (min 2.35, max 2.52) | 21 + 3 dispatch | tensori 3.2 MiB
+    me             0.889 ms  x10
+    synth          0.785 ms  x1
+    pixfield       0.224 ms  x2
+    select         0.158 ms  x1
+    luma           0.150 ms  x1
+    clean          0.118 ms  x2
+    tfield         0.027 ms  x1
+    rel            0.023 ms  x1
+    down           0.020 ms  x4
+    stats          0.002 ms  x1
+FBFG Lite v4 Performance flow  20%  coppia 1.42 ms + generato 0.65 ms = 2.07 ms (min 2.03, max 2.17) | 21 + 3 dispatch | tensori 3.1 MiB
+    me             0.885 ms  x10
+    synth          0.513 ms  x1
+    pixfield       0.222 ms  x2
+    luma           0.153 ms  x1
+    clean          0.116 ms  x2
+    select         0.111 ms  x1
+    tfield         0.026 ms  x1
+    rel            0.022 ms  x1
+    down           0.019 ms  x4
+    stats          0.002 ms  x1
+
+=== GnmScale benchmark frame generation: profilo, 2026-12-17 13:44, 1920x1080, HUD si, 60 coppie, sintesi bilineare ===
+FBFG Lite v5 flow  17%  coppia 1.43 ms + generato 0.70 ms = 2.13 ms (min 2.06, max 2.25) | 21 + 3 dispatch | tensori 2.3 MiB
+    me             0.939 ms  x10
+    synth          0.516 ms  x1
+    pixfield       0.199 ms  x2
+    luma           0.156 ms  x1
+    select         0.156 ms  x1
+    clean          0.098 ms  x2
+    tfield         0.023 ms  x1
+    down           0.019 ms  x4
+    rel            0.017 ms  x1
+    stats          0.001 ms  x1
+FBFG Lite v4 flow  17%  coppia 1.42 ms + generato 0.96 ms = 2.37 ms (min 2.30, max 2.50) | 21 + 3 dispatch | tensori 2.3 MiB
+    me             0.930 ms  x10
+    synth          0.788 ms  x1
+    pixfield       0.198 ms  x2
+    luma           0.152 ms  x1
+    select         0.143 ms  x1
+    clean          0.100 ms  x2
+    tfield         0.023 ms  x1
+    down           0.019 ms  x4
+    rel            0.017 ms  x1
+    stats          0.001 ms  x1
+FBFG Lite v4 Performance flow  17%  coppia 1.41 ms + generato 0.63 ms = 2.04 ms (min 1.98, max 2.14) | 21 + 3 dispatch | tensori 2.3 MiB
+    me             0.925 ms  x10
+    synth          0.515 ms  x1
+    pixfield       0.198 ms  x2
+    luma           0.155 ms  x1
+    clean          0.098 ms  x2
+    select         0.085 ms  x1
+    tfield         0.023 ms  x1
+    down           0.019 ms  x4
+    rel            0.018 ms  x1
+    stats          0.002 ms  x1
+
+=== GnmScale benchmark frame generation: profilo, 2026-12-17 13:44, 1920x1080, HUD si, 60 coppie, sintesi bilineare ===
+FBFG Lite v5 flow  17%  coppia 1.43 ms + generato 0.70 ms = 2.12 ms (min 2.06, max 2.25) | 21 + 3 dispatch | tensori 2.3 MiB
+    me             0.939 ms  x10
+    synth          0.517 ms  x1
+    pixfield       0.196 ms  x2
+    select         0.155 ms  x1
+    luma           0.154 ms  x1
+    clean          0.099 ms  x2
+    tfield         0.023 ms  x1
+    down           0.020 ms  x4
+    rel            0.017 ms  x1
+    stats          0.001 ms  x1
+FBFG Lite v5 flow  25%  coppia 1.46 ms + generato 0.73 ms = 2.20 ms (min 2.13, max 2.32) | 21 + 3 dispatch | tensori 5.0 MiB
+    me             0.926 ms  x10
+    synth          0.516 ms  x1
+    pixfield       0.277 ms  x2
+    select         0.188 ms  x1
+    luma           0.105 ms  x1
+    clean          0.095 ms  x2
+    rel            0.034 ms  x1
+    tfield         0.025 ms  x1
+    down           0.024 ms  x4
+    stats          0.002 ms  x1
+FBFG Lite v5 flow  35%  coppia 1.97 ms + generato 1.14 ms = 3.11 ms (min 3.07, max 3.20) | 24 + 3 dispatch | tensori 9.6 MiB
+    me             1.192 ms  x12
+    select         0.578 ms  x1
+    synth          0.524 ms  x1
+    pixfield       0.451 ms  x2
+    clean          0.120 ms  x2
+    luma           0.115 ms  x1
+    rel            0.065 ms  x1
+    tfield         0.037 ms  x1
+    down           0.028 ms  x5
+    stats          0.001 ms  x1
+FBFG Lite v4 flow  17%  coppia 1.42 ms + generato 0.95 ms = 2.37 ms (min 2.32, max 2.49) | 21 + 3 dispatch | tensori 2.3 MiB
+    me             0.928 ms  x10
+    synth          0.786 ms  x1
+    pixfield       0.196 ms  x2
+    luma           0.157 ms  x1
+    select         0.141 ms  x1
+    clean          0.100 ms  x2
+    tfield         0.024 ms  x1
+    down           0.019 ms  x4
+    rel            0.018 ms  x1
+    stats          0.001 ms  x1
+FBFG Lite v4 flow  25%  coppia 1.44 ms + generato 1.01 ms = 2.45 ms (min 2.40, max 2.57) | 21 + 3 dispatch | tensori 5.0 MiB
+    me             0.913 ms  x10
+    synth          0.792 ms  x1
+    pixfield       0.275 ms  x2
+    select         0.186 ms  x1
+    luma           0.103 ms  x1
+    clean          0.095 ms  x2
+    rel            0.035 ms  x1
+    tfield         0.025 ms  x1
+    down           0.021 ms  x4
+    stats          0.001 ms  x1
+FBFG Lite v4 flow  35%  coppia 1.97 ms + generato 1.14 ms = 3.10 ms (min 3.06, max 3.26) | 24 + 3 dispatch | tensori 9.6 MiB
+    me             1.185 ms  x12
+    synth          0.782 ms  x1
+    pixfield       0.447 ms  x2
+    select         0.316 ms  x1
+    clean          0.120 ms  x2
+    luma           0.117 ms  x1
+    rel            0.066 ms  x1
+    tfield         0.037 ms  x1
+    down           0.029 ms  x5
+    stats          0.001 ms  x1
+FBFG Lite v4 Performance flow  17%  coppia 1.41 ms + generato 0.63 ms = 2.04 ms (min 1.97, max 2.12) | 21 + 3 dispatch | tensori 2.3 MiB
+    me             0.925 ms  x10
+    synth          0.516 ms  x1
+    pixfield       0.195 ms  x2
+    luma           0.157 ms  x1
+    clean          0.098 ms  x2
+    select         0.086 ms  x1
+    tfield         0.023 ms  x1
+    down           0.019 ms  x4
+    rel            0.017 ms  x1
+    stats          0.001 ms  x1
+FBFG Lite v4 Performance flow  25%  coppia 1.44 ms + generato 0.67 ms = 2.11 ms (min 2.06, max 2.23) | 21 + 3 dispatch | tensori 5.0 MiB
+    me             0.912 ms  x10
+    synth          0.515 ms  x1
+    pixfield       0.275 ms  x2
+    select         0.129 ms  x1
+    luma           0.100 ms  x1
+    clean          0.096 ms  x2
+    rel            0.035 ms  x1
+    tfield         0.024 ms  x1
+    down           0.022 ms  x4
+    stats          0.001 ms  x1
+FBFG Lite v4 Performance flow  35%  coppia 1.96 ms + generato 0.77 ms = 2.73 ms (min 2.69, max 2.81) | 24 + 3 dispatch | tensori 9.5 MiB
+    me             1.187 ms  x12
+    synth          0.514 ms  x1
+    pixfield       0.442 ms  x2
+    select         0.226 ms  x1
+    clean          0.121 ms  x2
+    luma           0.117 ms  x1
+    rel            0.065 ms  x1
+    down           0.028 ms  x5
+    tfield         0.027 ms  x1
+    stats          0.001 ms  x1
+
+=== GnmScale benchmark frame generation: profilo, 2026-12-17 13:44, 1920x1080, HUD si, 60 coppie, sintesi bilineare ===
+FBFG Lite v5 flow  35%  coppia 1.98 ms + generato 1.14 ms = 3.12 ms (min 3.07, max 3.24) | 24 + 3 dispatch | tensori 9.6 MiB
+    me             1.197 ms  x12
+    select         0.578 ms  x1
+    synth          0.525 ms  x1
+    pixfield       0.450 ms  x2
+    clean          0.119 ms  x2
+    luma           0.118 ms  x1
+    rel            0.068 ms  x1
+    tfield         0.037 ms  x1
+    down           0.028 ms  x5
+    stats          0.001 ms  x1
+FBFG Lite v4 flow  35%  coppia 1.97 ms + generato 1.14 ms = 3.10 ms (min 3.06, max 3.20) | 24 + 3 dispatch | tensori 9.6 MiB
+    me             1.184 ms  x12
+    synth          0.782 ms  x1
+    pixfield       0.447 ms  x2
+    select         0.316 ms  x1
+    luma           0.120 ms  x1
+    clean          0.120 ms  x2
+    rel            0.065 ms  x1
+    tfield         0.037 ms  x1
+    down           0.028 ms  x5
+    stats          0.001 ms  x1
+FBFG Lite v4 Performance flow  35%  coppia 1.96 ms + generato 0.78 ms = 2.73 ms (min 2.68, max 2.84) | 24 + 3 dispatch | tensori 9.5 MiB
+    me             1.182 ms  x12
+    synth          0.520 ms  x1
+    pixfield       0.441 ms  x2
+    select         0.227 ms  x1
+    clean          0.119 ms  x2
+    luma           0.117 ms  x1
+    rel            0.067 ms  x1
+    down           0.028 ms  x5
+    tfield         0.026 ms  x1
+    stats          0.001 ms  x1

@@ -1,0 +1,402 @@
+-- GnmScale: registratore (il file di log e' spento). Le prime 120 righe della sessione e le ultime 280. --
+00:00:15.742 I ================================================================
+00:00:15.742 I  GnmScale - log del plugin. Tempo = dall'avvio del gioco.
+00:00:15.742 I  Livelli: I informazione, W avviso, E errore (cerca ' E ' e ' W ').
+00:00:15.742 I  La sessione precedente e' in gnmscale.prev.log.
+00:00:15.742 I ================================================================
+00:00:15.742 I [sessione] GnmScale 01.00 | git 18cc8b8 | compilato Oct 29 2026 10:40:49 | senza frame generation
+00:00:15.742 I [sessione] avvio: 2026-12-24 14:33:36 (ora della console)
+00:00:15.742 I [sessione] console: firmware 13.52 (13520001) | PS4 (base o Slim)
+00:00:15.749 I [sessione] gioco: CUSA00265 "?" versione ?
+00:00:15.749 I [sessione] configurazione: /data/GnmScale/config-CUSA00265.ini (del gioco)
+00:00:15.749 I [sessione] in breve: plugin acceso | SR accesa fbsr3-pico-fidelity-femto intensita' 1.00 | FG 2× fbfg-lite5, flow 35%, HUD no | fermo fps 0 | menu l3r3 | lingua en
+00:00:15.749 I [cfg] impostazioni diverse dal default:
+00:00:15.751 I [cfg]   log = 0   (default 1)
+00:00:15.751 I [cfg]   mem_onion_mb = 5   (default 8)
+00:00:15.751 I [cfg]   mem_garlic_mb = 2   (default 24)
+00:00:15.751 I [cfg]   fg_mult = 2   (default 0)
+00:00:15.751 I [cfg]   game_res = 3   (default 0)
+00:00:15.751 I [cfg]   mem_fg_mb = 11   (default 0)
+00:00:15.752 I [cfg]   reshade = 1   (default 0)
+00:00:15.753 I ================================================================
+00:00:15.753 I [guardia] spenta in questa build (BE_GUARD_LOCKED)
+00:00:15.754 I [fg] questa build non include le reti di frame generation: FBFG Lite v5 (solo shader)
+00:00:15.754 I [be] misura all'avvio (nessuna allocazione):
+00:00:15.754 I [gpumem] disponibile: flessibile 89 MiB (rc 0x00000000) | diretta 4088 MiB @ 0x28800000 (rc 0x00000000) | diretta totale 4736 MiB
+00:00:15.754 I [plugin] stage=7 (3=motore 4=+submit 5=+compute 6=pieno)
+00:00:15.754 I [gc] segmento dati di libSceGnmDriver non trovato
+00:00:15.761 I [hook] nessuno slot GOT per 80045f8a0
+00:00:15.761 I [hook] scansione: mi riconosco come 0..0 / 'gnmscale_plugin.prx'
+00:00:15.967 I [hook] scansione mappature: 425 regioni esaminate, 0 slot per 80045f8a0
+00:00:15.974 I [hook] nessuno slot GOT per 80045fe60
+00:00:15.981 I [hook] nessuno slot GOT per 8004608c0
+00:00:15.981 I [diag] osservatori totali: flip=0 flip2=0 submit=1 submitWl=1
+00:00:15.981 I [hook] passata completa: flip=1 flipWorkload=1 registerBuffers=1, fd=-1
+00:00:15.981 I [hook] riepilogo: flip=1 slot, flipWorkload=1 slot, submitFlipVO=0 slot, registerBuffers=1 slot, setFlipRate=1 slot
+00:00:15.981 I [hook] simboli: submitAndFlip=800475690 forWorkload=800475410 registerBuffers=80045f620
+00:00:15.981 I [res] sceVideoOutGetResolutionStatus (80045fe60): 1 slot nel gioco
+00:00:15.981 I [res] sceVideoOutAddSetModeEvent (8004608c0): 0 slot nel gioco, 0 chiamate - il gioco non ascolta il cambio di schermo
+00:00:15.988 I [hook] eboot.bin: slot GOT eb65428 (seg 2, prot 1): 800475720 -> 80086b390
+00:00:15.989 I [hook] libfmod.prx: slot GOT 804c0208 (seg 2, prot 1): 800475720 -> 80086b390
+00:00:15.993 I [fg] aggancio di sceGnmSubmitDone: 2 slot
+00:00:15.993 I [hook] modulo non caricato: libSceVideoOut.sprx
+00:00:15.997 I [hook] libfmod.prx: slot GOT 804c0198 (seg 2, prot 1): 800477cf0 -> 80086ace0
+00:00:16.005 I [hook] libfmod.prx: slot GOT 804c01b0 (seg 2, prot 1): 800478020 -> 80086add0
+00:00:16.008 I [fg] osservatori delle code di calcolo del gioco: Map 1, MapPrio 0, DingDong 1 slot
+00:00:16.008 I [hook] modulo non caricato: libScePad.sprx
+00:00:16.008 I [hook] scePadGetHandle = 8004c4c30 (dai nostri import: l'elenco moduli non lo ha)
+00:00:16.008 I [hook] modulo non caricato: libScePad.sprx
+00:00:16.008 I [hook] scePadReadState = 8004c60a0 (dai nostri import: l'elenco moduli non lo ha)
+00:00:16.008 I [hook] modulo non caricato: libSceUserService.sprx
+00:00:16.008 I [hook] sceUserServiceGetInitialUser = 80081b400 (dai nostri import: l'elenco moduli non lo ha)
+00:00:16.008 I [hook] modulo non caricato: libScePad.sprx
+00:00:16.008 I [hook] scePadRead = 8004c60b0 (dai nostri import: l'elenco moduli non lo ha)
+00:00:16.008 I [hook] modulo non caricato: libScePad.sprx
+00:00:16.008 I [hook] scePadReadState = 8004c60a0 (dai nostri import: l'elenco moduli non lo ha)
+00:00:16.008 I [hook] modulo non caricato: libScePad.sprx
+00:00:16.008 I [hook] scePadReadExt = 8004c60d0 (dai nostri import: l'elenco moduli non lo ha)
+00:00:16.009 I [hook] modulo non caricato: libScePad.sprx
+00:00:16.009 I [hook] scePadReadStateExt = 8004c60c0 (dai nostri import: l'elenco moduli non lo ha)
+00:00:16.015 I [hook] nessuno slot GOT per 8004c60b0
+00:00:16.021 I [hook] eboot.bin: slot GOT eb64018 (seg 2, prot 1): 8004c60a0 -> 8008a8960
+00:00:16.033 I [hook] nessuno slot GOT per 8004c60d0
+00:00:16.040 I [hook] nessuno slot GOT per 8004c60c0
+00:00:16.040 I [pad] cattura: 1 slot GOT riscritti (read 8004c60b0, readState 8004c60a0)
+00:00:16.040 I [pad] menu in gioco: l3r3
+00:00:16.040 I [plugin] compute_init=1 onion_wb=1 fw_emitters=0 split=0 (no (all processed)) out_mode=0 (copy)
+00:00:16.040 I [plugin] misura a gioco avviato:
+00:00:16.040 I [gpumem] disponibile: flessibile 89 MiB (rc 0x00000000) | diretta 4088 MiB @ 0x28800000 (rc 0x00000000) | diretta totale 4736 MiB
+00:00:16.042 I [sysflex] prova 4096 KiB a 881540000 (scrivibile): flessibile del gioco 91136 -> 91136 -> 91136 KiB
+00:00:16.963 I [sysflex] ACCESA: almeno 96 MiB liberi nel pool di sistema, ne lascio sempre 16 alle librerie (si usa solo quando il gioco non lascia memoria)
+00:00:16.963 I [gpumem] scanout prenotato: 8 MiB a 881600000 (fisica 0x127800000)
+00:00:16.963 I [gpumem] scanout prenotato: 8 MiB a 881e00000 (fisica 0x127000000)
+00:00:16.963 I [fg] buffer dei generati prenotati: 2 su 2 (8160 KiB l'uno)
+00:00:16.963 I [gpumem] disponibile: flessibile 89 MiB (rc 0x00000000) | diretta 4072 MiB @ 0x28800000 (rc 0x00000000) | diretta totale 4736 MiB
+00:00:16.963 I [plugin] alloco 5 MiB onion + 2 MiB garlic (da config.ini)
+00:00:16.963 I [gpumem] onion: 6 MiB a 40000000 (fisica 0x126800000, WB_ONION)
+00:00:16.964 I [gpumem] garlic: 2 MiB a 40600000 (fisica 0x126000000, WC_GARLIC)
+00:00:16.965 I [gpumem] onion: 40000000 .. 40600000 (6 MiB)
+00:00:16.965 I [gpumem] garlic: 40600000 .. 40800000 (2 MiB)
+00:00:16.966 I [gpumem] fg: 12 MiB a 40800000 (fisica 0x125000000, WC_GARLIC)
+00:00:16.968 I [fg] arena dei tensori: 12288 KiB (ne servono 10497)
+00:00:16.968 I [plugin] stage 1 superato: arene GPU allocate
+00:00:16.968 I [plugin] stage 7: hook gia' installati, motore abilitato
+00:00:16.968 I [res] game_res 1920x1080 nei dati del gioco: 0 coppie sostituite
+00:00:16.968 I [res] game_res: il gioco registra 1920x1080, come richiesto
+00:00:16.968 I [plugin] RegisterBuffers: handle 1309737216, idx 0..1, 1920x1080 pitch 1920 fmt 0x80000000 tmode 0
+00:00:16.968 I [plugin]   idx 0 -> 250000000
+00:00:16.968 I [plugin]   idx 1 -> 254000000
+00:00:16.968 I [diag] Submit: count=1, ultimo DCB 964 dword
+00:00:16.968 I [diag]   coda +956  C0004600 00000731 C0044700 00038504
+00:00:16.969 I [diag]   coda +960  3EC24000 22000002 00000000 00000000
+00:00:16.969 I [diag]   ophint 68752000 a +272 (hdr C0011000)
+00:00:16.969 I [diag]   ophint 68752000 a +318 (hdr C0021000)
+00:00:16.969 I [diag]   ophint 6875000D a +329 (hdr C0001000)
+00:00:16.969 I [diag]   ophint 6875000D a +337 (hdr C0001000)
+00:00:16.969 I [diag]   ophint 6875000D a +345 (hdr C0001000)
+00:00:16.969 I [diag]   ophint 68753000 a +362 (hdr C0031000)
+00:00:16.969 I [diag]   ophint 68753000 a +615 (hdr C0011000)
+00:00:17.181 I [diag] Submit: count=1, ultimo DCB 980 dword
+00:00:17.182 I [diag]   coda +972  C0004600 00000731 C0044700 00038504
+00:00:17.182 I [diag]   coda +976  3EC24000 22000002 00000000 00000000
+00:00:17.182 I [diag]   ophint 68752000 a +272 (hdr C0011000)
+00:00:17.182 I [diag]   ophint 68752000 a +318 (hdr C0021000)
+00:00:17.182 I [diag]   ophint 6875000D a +329 (hdr C0001000)
+00:00:17.182 I [diag]   ophint 6875000D a +337 (hdr C0001000)
+00:00:17.182 I [diag]   ophint 6875000D a +345 (hdr C0001000)
+00:00:17.182 I [diag]   ophint 68753000 a +362 (hdr C0031000)
+00:00:17.182 I [diag]   ophint 68753000 a +630 (hdr C0021000)
+00:00:17.184 I [diag] Submit: count=1, ultimo DCB 980 dword
+00:00:17.184 I [diag]   coda +972  C0004600 00000731 C0044700 00038504
+00:00:17.184 I [diag]   coda +976  3EC24000 22000002 00000000 00000000
+00:00:17.184 I [diag]   ophint 68752000 a +272 (hdr C0011000)
+00:00:17.184 I [diag]   ophint 68752000 a +318 (hdr C0021000)
+00:00:17.184 I [diag]   ophint 6875000D a +329 (hdr C0001000)
+00:00:17.184 I [diag]   ophint 6875000D a +337 (hdr C0001000)
+00:00:17.184 I [diag]   ophint 6875000D a +345 (hdr C0001000)
+00:00:17.184 I [diag]   ophint 68753000 a +362 (hdr C0031000)
+00:00:17.184 I [diag]   ophint 68753000 a +630 (hdr C0021000)
+00:00:21.019 I [fps] fermo tolto: torno al ritmo del gioco (60Hz)
+00:00:21.019 I [pad] agganciato: utente 309309503, handle 50988288. Menu: combinazione 0x6
+00:00:21.268 I [sb] /data/GnmScale/models/overlay/overlay.sb: pgm 00000000:00400000 rsrc1 002C00C5 rsrc2 00000986 thr 8x8x1
+-- ... 118 righe non conservate ... --
+00:00:22.786 I [fg] FBFG Lite v5 dispatch 2 down: gruppi 42x24x2, VGPR 12
+00:00:22.786 I [fg] FBFG Lite v5 dispatch 3 down: gruppi 21x12x2, VGPR 12
+00:00:22.786 I [fgtrace] #1: grafo ok, 28 dispatch, 14336 byte di arena, 2020 dword
+00:00:22.786 I [fgtrace] #1: invio A (2 buffer, flip idx 14, modo 1, arg 3)
+00:00:22.786 I [fgtrace] #1: invio A = 0x00000000
+00:00:22.787 I [fg] thread dei flip avviato: una chiamata di flip per vblank, 2000 us dopo il vblank
+00:00:22.787 I [gpumem] diagnostica: 64 KiB a 41c00000
+00:00:22.787 I [gpumem] display: 8 MiB a 41e00000 (fisica 0x124000000, WC_GARLIC)
+00:00:22.787 I [fg] copia pulita del fotogramma vero per il pannello: 8160 KiB (la rete non vede piu' menu e badge)
+00:00:22.787 I [fgtrace] #1: 1 sottomissioni in piu' affidate al thread dei flip
+00:00:22.787 I [fgtrace] #1: flip fotogramma vero (idx 1, arg 3) = 0x00000000
+00:00:22.938 I [diag] fotogramma lungo: il gioco torna al flip dopo 152 ms (chiamata 2, 2 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:00:22.938 I [fgtrace] ritmo: attendo la coda
+00:00:22.938 I [fgtrace] ritmo: fatto
+00:00:22.938 I [fgprog] GPU: iniziato #1/28 (synth), finito #1/28 (synth)
+00:00:22.938 I [plugin] frame 2: prepareFlip SPOSTATO da +3220 a +3234 (len 64)
+00:00:22.938 I [fgtrace] #2: registro il grafo (precedente idx 1, questo idx 0, uscita idx 14, slot 2, waitFlipDone driver, label 0)
+00:00:22.938 I [fgtrace] #2: grafo ok, 27 dispatch, 13824 byte di arena, 1950 dword
+00:00:22.938 I [fgtrace] #2: invio A (2 buffer, flip idx 14, modo 1, arg 4)
+00:00:22.938 I [fgtrace] #2: invio A = 0x00000000
+00:00:22.939 I [fgtrace] #2: 1 sottomissioni in piu' affidate al thread dei flip
+00:00:22.939 I [fgtrace] #2: flip fotogramma vero (idx 0, arg 4) = 0x00000000
+00:00:23.023 I [diag] fotogramma lungo: il gioco torna al flip dopo 84 ms (chiamata 3, 3 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:00:23.023 I [fgtrace] ritmo: attendo la coda
+00:00:23.023 I [fgtrace] ritmo: fatto
+00:00:23.023 I [fgprog] GPU: iniziato #2/27 (synth), finito #2/27 (synth)
+00:00:23.023 I [fgtrace] #3: registro il grafo (precedente idx 0, questo idx 1, uscita idx 14, slot 3, waitFlipDone driver, label 0)
+00:00:23.023 I [fgtrace] #3: grafo ok, 27 dispatch, 13824 byte di arena, 1950 dword
+00:00:23.023 I [fgtrace] #3: invio A (2 buffer, flip idx 14, modo 1, arg 5)
+00:00:23.023 I [fgtrace] #3: invio A = 0x00000000
+00:00:23.024 I [fgtrace] #3: 1 sottomissioni in piu' affidate al thread dei flip
+00:00:23.024 I [fgtrace] #3: flip fotogramma vero (idx 1, arg 5) = 0x00000000
+00:00:23.403 I [diag] fotogramma lungo: il gioco torna al flip dopo 380 ms (chiamata 4, 4 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:00:23.403 I [fgtrace] ritmo: attendo la coda
+00:00:23.403 I [fgtrace] ritmo: fatto
+00:00:23.403 I [fgprog] GPU: iniziato #3/27 (synth), finito #3/27 (synth)
+00:00:23.403 I [fgtrace] #4: registro il grafo (precedente idx 1, questo idx 0, uscita idx 14, slot 0, waitFlipDone driver, label 0)
+00:00:23.403 I [fgtrace] #4: grafo ok, 27 dispatch, 13824 byte di arena, 1950 dword
+00:00:23.403 I [fgtrace] #4: invio A (2 buffer, flip idx 14, modo 1, arg 6)
+00:00:23.403 I [fgtrace] #4: invio A = 0x00000000
+00:00:23.403 I [fgtrace] #4: 1 sottomissioni in piu' affidate al thread dei flip
+00:00:23.403 I [fgtrace] #4: flip fotogramma vero (idx 0, arg 6) = 0x00000000
+00:00:23.480 I [fgprog] GPU: iniziato #4/27 (synth), finito #4/27 (synth)
+00:00:25.280 I [fg] fg_flip_gpu: coi flip della GPU il gioco resta in SubmitDone 16 ms a fotogramma (media)
+00:00:30.217 I [fg] STALLO: il gioco non entra nel flip da 2000 ms, stadio 6 (uscito 2000 ms fa); flip in coda 0 (GPU 0), a schermo idx 0, flip totali 297; fgProg 4=0 5=0 6=0, fgDoneSeq 0, cpuNeed 0 0, genSel 0, lavori 0 0, adattiva 0 (n 2), fgMult 2
+00:00:31.576 I [diag] fotogramma lungo: il gioco torna al flip dopo 1257 ms (chiamata 153, 153 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:00:32.582 I [diag] fotogramma lungo: il gioco torna al flip dopo 127 ms (chiamata 181, 181 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:00:33.207 I [diag] fotogramma lungo: il gioco torna al flip dopo 252 ms (chiamata 194, 194 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:00:36.698 I [diag] fotogramma lungo: il gioco torna al flip dopo 306 ms (chiamata 291, 291 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:00:40.165 I [diag] fotogramma lungo: il gioco torna al flip dopo 487 ms (chiamata 382, 382 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:00:40.889 I [diag] fotogramma lungo: il gioco torna al flip dopo 109 ms (chiamata 401, 401 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:00:47.837 I [plugin] chiamata 600: FORMA count=1, ccb bitmap 00000001
+00:00:47.837 I [plugin]   [0] dcb 123776 byte, ccb 22952 byte
+00:00:47.837 I [plugin] chiamata 600: innestati 599 | niente flip 0 | troppo grande 0 | coda invalida 0 | illeggibile 0 | count strano 0 | max 31088 dword
+00:00:47.837 I [perf] CPU nell'hook: 1897.16 us/frame | lock 0.66 | pad 8.65 | prep 1488.52 | passate 398.48 | picco 1082512 us su 599 frame (~1,6 GHz, tempo di orologio)
+00:00:47.837 I [perf] prepareFlip spostato 73 volte in questa finestra (ultimo +31024)
+00:00:47.837 I [fg] barriere fra i dispatch: 14951 emesse, 0 risparmiate (una dopo ogni dispatch)
+00:00:47.837 I [diag] intervalli delle chiamate del gioco: min 8198 us, medio 44770 us, max 2030981 us (599)
+00:00:47.837 I [diag] intervalli delle nostre chiamate di flip: min 5 us, medio 7 us, max 338 us (598)
+00:00:47.837 I [diag] intervalli SubmitDone: nel driver: min 10 us, medio 12951 us, max 32097 us (1207)
+00:00:47.837 I [diag] intervalli SubmitDone: attesa del nostro lock: min 0 us, medio 2 us, max 73 us (1207)
+00:00:47.837 I [diag] il gioco chiama sceGnmSubmitDone: 1207 volte, 15645280 us dentro in tutto, max 32106 us
+00:00:47.837 I [diag] DingDong del gioco: 0
+00:00:47.837 I [diag] intervalli DURATA dei flip dei fotogrammi veri: min 32 us, medio 40 us, max 118 us (598)
+00:00:47.837 I [pacing] a schermo per 1/2/3/4/5+ vblank - veri: 578 0 4 3 12 | generati: 597 0 0 0 0 | campioni persi 0
+00:00:47.837 I [diag] intervalli uscita dal flip -> ingresso in SubmitDone: min 1 us, medio 5510 us, max 679385 us (1196)
+00:00:47.837 I [diag] SUL POSTO generato a schermo per 1/2/3/4 refresh: 0 0 0 0
+00:00:47.837 I [diag] vblank in piu' aspettati per la coda piena: 0 | flip CPU chiamati fuori griglia (refresh salvati): 0
+00:00:47.837 I [fg] generati 598 | fotogrammi senza 1 | flip in piu' rifiutati 0 | attese del ritmo 0 (media 0 us, scadute 0) | coda massima 2 | attese della rete prima del gioco (2 buffer) 0 | senza per GPU indietro 0
+00:00:47.838 I [plugin] frame 600: 30880 dword fusi su 1 buffer (gioco 30944, flip a +30880), rc 0x00000000
+00:00:48.063 I [diag] fotogramma lungo: il gioco torna al flip dopo 192 ms (chiamata 601, 1 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:00:51.924 I [stato] gioco 23.9 fps, schermo 47.7 fps | SR attiva fbsr3-pico-fidelity-femto | FG attiva 2× fbfg-lite5 | libera: diretta 3280 MiB, flessibile 69 MiB, sistema 96 MiB | GnmScale 52 MiB | menu chiuso | avvisi 1, errori 0 | ultimo: [fg] fg_f
+00:00:53.139 I [diag] fotogramma lungo: il gioco torna al flip dopo 81 ms (chiamata 752, 152 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:00:53.931 I [diag] fotogramma lungo: il gioco torna al flip dopo 105 ms (chiamata 774, 174 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:00:56.610 I [diag] fotogramma lungo: il gioco torna al flip dopo 699 ms (chiamata 835, 235 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:00:59.063 I [fg] STALLO: il gioco non entra nel flip da 2000 ms, stadio 6 (uscito 2000 ms fa); flip in coda 0 (GPU 0), a schermo idx 1, flip totali 1699; fgProg 4=0 5=0 6=0, fgDoneSeq 0, cpuNeed 0 0, genSel 0, lavori 0 0, adattiva 0 (n 2), fgMult 2
+00:01:01.751 I [diag] fotogramma lungo: il gioco torna al flip dopo 234 ms (chiamata 905, 305 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:01:11.543 I [plugin] chiamata 1200: innestati 1199 | niente flip 0 | troppo grande 0 | coda invalida 0 | illeggibile 0 | count strano 0 | max 32982 dword
+00:01:11.543 I [perf] CPU nell'hook: 92.30 us/frame | lock 0.67 | pad 8.81 | prep 22.95 | passate 59.05 | picco 402 us su 600 frame (~1,6 GHz, tempo di orologio)
+00:01:11.543 I [perf] prepareFlip spostato 25 volte in questa finestra (ultimo +22218)
+00:01:11.543 I [fg] barriere fra i dispatch: 15000 emesse, 0 risparmiate (una dopo ogni dispatch)
+00:01:11.543 I [diag] intervalli delle chiamate del gioco: min 15355 us, medio 39510 us, max 2672676 us (600)
+00:01:11.544 I [diag] intervalli delle nostre chiamate di flip: min 5 us, medio 7 us, max 135 us (600)
+00:01:11.544 I [diag] intervalli SubmitDone: nel driver: min 10 us, medio 13067 us, max 28388 us (1200)
+00:01:11.544 I [diag] intervalli SubmitDone: attesa del nostro lock: min 0 us, medio 2 us, max 41 us (1200)
+00:01:11.544 I [diag] il gioco chiama sceGnmSubmitDone: 1200 volte, 15695068 us dentro in tutto, max 28398 us
+00:01:11.544 I [diag] DingDong del gioco: 0
+00:01:11.544 I [diag] intervalli DURATA dei flip dei fotogrammi veri: min 30 us, medio 42 us, max 101 us (600)
+00:01:11.544 I [pacing] a schermo per 1/2/3/4/5+ vblank - veri: 591 3 1 1 4 | generati: 600 0 0 0 0 | campioni persi 0
+00:01:11.544 I [diag] intervalli uscita dal flip -> ingresso in SubmitDone: min 1 us, medio 4278 us, max 698893 us (1199)
+00:01:11.544 I [diag] SUL POSTO generato a schermo per 1/2/3/4 refresh: 0 0 0 0
+00:01:11.544 I [diag] vblank in piu' aspettati per la coda piena: 0 | flip CPU chiamati fuori griglia (refresh salvati): 0
+00:01:11.544 I [fg] generati 1198 | fotogrammi senza 1 | flip in piu' rifiutati 0 | attese del ritmo 0 (media 0 us, scadute 0) | coda massima 2 | attese della rete prima del gioco (2 buffer) 0 | senza per GPU indietro 0
+00:01:11.544 I [plugin] frame 1200: 22218 dword fusi su 1 buffer (gioco 22282, flip a +22218), rc 0x00000000
+00:01:11.736 I [diag] fotogramma lungo: il gioco torna al flip dopo 192 ms (chiamata 1200, 0 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:01:22.172 I [diag] fotogramma lungo: il gioco torna al flip dopo 1719 ms (chiamata 1463, 263 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:01:22.172 I [stato] gioco 24.7 fps, schermo 49.4 fps | SR attiva fbsr3-pico-fidelity-femto | FG attiva 2× fbfg-lite5 | libera: diretta 3150 MiB, flessibile 69 MiB, sistema 96 MiB | GnmScale 52 MiB | menu chiuso | avvisi 1, errori 0 | ultimo: [fg] fg_f
+00:01:24.533 I [diag] fotogramma lungo: il gioco torna al flip dopo 92 ms (chiamata 1532, 332 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:01:25.233 I [diag] fotogramma lungo: il gioco torna al flip dopo 326 ms (chiamata 1545, 345 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:01:25.432 I [diag] fotogramma lungo: il gioco torna al flip dopo 179 ms (chiamata 1547, 347 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:01:30.226 I [diag] fotogramma lungo: il gioco torna al flip dopo 380 ms (chiamata 1681, 481 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:01:34.183 I [plugin] chiamata 1800: innestati 1799 | niente flip 0 | troppo grande 0 | coda invalida 0 | illeggibile 0 | count strano 0 | max 32982 dword
+00:01:34.183 I [perf] CPU nell'hook: 89.83 us/frame | lock 0.66 | pad 8.38 | prep 22.14 | passate 57.78 | picco 236 us su 600 frame (~1,6 GHz, tempo di orologio)
+00:01:34.183 I [perf] prepareFlip spostato 45 volte in questa finestra (ultimo +30522)
+00:01:34.183 I [fg] barriere fra i dispatch: 15000 emesse, 0 risparmiate (una dopo ogni dispatch)
+00:01:34.183 I [diag] intervalli delle chiamate del gioco: min 14696 us, medio 37732 us, max 1719370 us (600)
+00:01:34.183 I [diag] intervalli delle nostre chiamate di flip: min 5 us, medio 6 us, max 45 us (600)
+00:01:34.183 I [diag] intervalli SubmitDone: nel driver: min 10 us, medio 13135 us, max 28696 us (1200)
+00:01:34.183 I [diag] intervalli SubmitDone: attesa del nostro lock: min 0 us, medio 2 us, max 35 us (1200)
+00:01:34.183 I [diag] il gioco chiama sceGnmSubmitDone: 1200 volte, 15774604 us dentro in tutto, max 28705 us
+00:01:34.183 I [diag] DingDong del gioco: 0
+00:01:34.183 I [diag] intervalli DURATA dei flip dei fotogrammi veri: min 32 us, medio 40 us, max 166 us (600)
+00:01:34.183 I [pacing] a schermo per 1/2/3/4/5+ vblank - veri: 591 1 3 0 5 | generati: 600 0 0 0 0 | campioni persi 0
+00:01:34.183 I [diag] intervalli uscita dal flip -> ingresso in SubmitDone: min 1 us, medio 4124 us, max 380339 us (1199)
+00:01:34.183 I [diag] SUL POSTO generato a schermo per 1/2/3/4 refresh: 0 0 0 0
+00:01:34.183 I [diag] vblank in piu' aspettati per la coda piena: 0 | flip CPU chiamati fuori griglia (refresh salvati): 0
+00:01:34.183 I [fg] generati 1798 | fotogrammi senza 1 | flip in piu' rifiutati 0 | attese del ritmo 0 (media 0 us, scadute 0) | coda massima 2 | attese della rete prima del gioco (2 buffer) 0 | senza per GPU indietro 0
+00:01:34.183 I [plugin] frame 1800: 30522 dword fusi su 1 buffer (gioco 30586, flip a +30522), rc 0x00000000
+00:01:34.375 I [diag] fotogramma lungo: il gioco torna al flip dopo 192 ms (chiamata 1800, 0 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:01:50.850 I [plugin] ophint 68752000 chiude un NOP di 22 dword ma non e' un flip noto: IGNORATO (segnalalo)
+00:01:52.184 I [stato] gioco 29.0 fps, schermo 58.0 fps | SR attiva fbsr3-pico-fidelity-femto | FG attiva 2× fbfg-lite5 | libera: diretta 3102 MiB, flessibile 69 MiB, sistema 96 MiB | GnmScale 52 MiB | menu chiuso | avvisi 1, errori 0 | ultimo: [fg] fg_f
+00:01:54.353 I [plugin] chiamata 2400: innestati 2399 | niente flip 0 | troppo grande 0 | coda invalida 0 | illeggibile 0 | count strano 0 | max 32982 dword
+00:01:54.353 I [perf] CPU nell'hook: 87.40 us/frame | lock 0.66 | pad 8.34 | prep 20.58 | passate 57.02 | picco 204 us su 600 frame (~1,6 GHz, tempo di orologio)
+00:01:54.353 I [perf] prepareFlip spostato 43 volte in questa finestra (ultimo +29860)
+00:01:54.353 I [fg] barriere fra i dispatch: 15000 emesse, 0 risparmiate (una dopo ogni dispatch)
+00:01:54.353 I [diag] intervalli delle chiamate del gioco: min 15012 us, medio 33617 us, max 192119 us (600)
+00:01:54.353 I [diag] intervalli delle nostre chiamate di flip: min 5 us, medio 6 us, max 34 us (600)
+00:01:54.353 I [diag] intervalli SubmitDone: nel driver: min 10 us, medio 13138 us, max 28066 us (1200)
+00:01:54.353 I [diag] intervalli SubmitDone: attesa del nostro lock: min 0 us, medio 2 us, max 28 us (1200)
+00:01:54.353 I [diag] il gioco chiama sceGnmSubmitDone: 1200 volte, 15777890 us dentro in tutto, max 28075 us
+00:01:54.353 I [diag] DingDong del gioco: 0
+00:01:54.353 I [diag] intervalli DURATA dei flip dei fotogrammi veri: min 33 us, medio 39 us, max 122 us (600)
+00:01:54.353 I [pacing] a schermo per 1/2/3/4/5+ vblank - veri: 598 1 0 0 1 | generati: 599 0 0 0 0 | campioni persi 0
+00:01:54.353 I [diag] intervalli uscita dal flip -> ingresso in SubmitDone: min 1 us, medio 3488 us, max 191631 us (1200)
+00:01:54.353 I [diag] SUL POSTO generato a schermo per 1/2/3/4 refresh: 0 0 0 0
+00:01:54.353 I [diag] vblank in piu' aspettati per la coda piena: 0 | flip CPU chiamati fuori griglia (refresh salvati): 0
+00:01:54.353 I [fg] generati 2398 | fotogrammi senza 1 | flip in piu' rifiutati 0 | attese del ritmo 0 (media 0 us, scadute 0) | coda massima 2 | attese della rete prima del gioco (2 buffer) 0 | senza per GPU indietro 0
+00:01:54.353 I [plugin] frame 2400: 29860 dword fusi su 1 buffer (gioco 29924, flip a +29860), rc 0x00000000
+00:01:54.547 I [diag] fotogramma lungo: il gioco torna al flip dopo 193 ms (chiamata 2400, 0 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:01:56.472 I [diag] fotogramma lungo: il gioco torna al flip dopo 751 ms (chiamata 2437, 37 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:01:58.890 I [fg] STALLO: il gioco non entra nel flip da 2000 ms, stadio 6 (uscito 2000 ms fa); flip in coda 0 (GPU 0), a schermo idx 0, flip totali 4901; fgProg 4=0 5=0 6=0, fgDoneSeq 0, cpuNeed 0 0, genSel 0, lavori 0 0, adattiva 0 (n 2), fgMult 2
+00:02:03.819 I [diag] fotogramma lungo: il gioco torna al flip dopo 239 ms (chiamata 2542, 142 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:02:19.059 I [plugin] chiamata 3000: innestati 2999 | niente flip 0 | troppo grande 0 | coda invalida 0 | illeggibile 0 | count strano 0 | max 32982 dword
+00:02:19.059 I [perf] CPU nell'hook: 90.63 us/frame | lock 0.66 | pad 8.63 | prep 22.30 | passate 58.20 | picco 220 us su 600 frame (~1,6 GHz, tempo di orologio)
+00:02:19.059 I [perf] prepareFlip spostato 17 volte in questa finestra (ultimo +22218)
+00:02:19.059 I [fg] barriere fra i dispatch: 15000 emesse, 0 risparmiate (una dopo ogni dispatch)
+00:02:19.059 I [diag] intervalli delle chiamate del gioco: min 14746 us, medio 41176 us, max 3715588 us (600)
+00:02:19.059 I [diag] intervalli delle nostre chiamate di flip: min 5 us, medio 7 us, max 44 us (600)
+00:02:19.059 I [diag] intervalli SubmitDone: nel driver: min 10 us, medio 13220 us, max 28221 us (1200)
+00:02:19.059 I [diag] intervalli SubmitDone: attesa del nostro lock: min 0 us, medio 2 us, max 102 us (1200)
+00:02:19.059 I [diag] il gioco chiama sceGnmSubmitDone: 1200 volte, 15878123 us dentro in tutto, max 28322 us
+00:02:19.059 I [diag] DingDong del gioco: 0
+00:02:19.059 I [diag] intervalli DURATA dei flip dei fotogrammi veri: min 32 us, medio 41 us, max 134 us (600)
+00:02:19.059 I [pacing] a schermo per 1/2/3/4/5+ vblank - veri: 596 0 0 0 4 | generati: 601 0 0 0 0 | campioni persi 0
+00:02:19.059 I [diag] intervalli uscita dal flip -> ingresso in SubmitDone: min 1 us, medio 4093 us, max 750793 us (1199)
+00:02:19.059 I [diag] SUL POSTO generato a schermo per 1/2/3/4 refresh: 0 0 0 0
+00:02:19.059 I [diag] vblank in piu' aspettati per la coda piena: 0 | flip CPU chiamati fuori griglia (refresh salvati): 0
+00:02:19.059 I [fg] generati 2998 | fotogrammi senza 1 | flip in piu' rifiutati 0 | attese del ritmo 0 (media 0 us, scadute 0) | coda massima 2 | attese della rete prima del gioco (2 buffer) 0 | senza per GPU indietro 0
+00:02:19.059 I [plugin] frame 3000: 22218 dword fusi su 1 buffer (gioco 22282, flip a +22218), rc 0x00000000
+00:02:19.250 I [diag] fotogramma lungo: il gioco torna al flip dopo 191 ms (chiamata 3000, 0 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:02:21.419 I [diag] fotogramma lungo: il gioco torna al flip dopo 1389 ms (chiamata 3025, 25 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:02:21.567 I [diag] fotogramma lungo: il gioco torna al flip dopo 102 ms (chiamata 3028, 28 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:02:22.198 I [stato] gioco 23.8 fps, schermo 47.5 fps | SR attiva fbsr3-pico-fidelity-femto | FG attiva 2× fbfg-lite5 | libera: diretta 3036 MiB, flessibile 69 MiB, sistema 96 MiB | GnmScale 52 MiB | menu chiuso | avvisi 1, errori 0 | ultimo: [fg] fg_f
+00:02:40.616 I [plugin] chiamata 3600: innestati 3599 | niente flip 0 | troppo grande 0 | coda invalida 0 | illeggibile 0 | count strano 0 | max 32982 dword
+00:02:40.616 I [perf] CPU nell'hook: 86.33 us/frame | lock 0.65 | pad 8.13 | prep 20.51 | passate 56.25 | picco 209 us su 600 frame (~1,6 GHz, tempo di orologio)
+00:02:40.616 I [perf] prepareFlip spostato 12 volte in questa finestra (ultimo +27906)
+00:02:40.616 I [fg] barriere fra i dispatch: 15000 emesse, 0 risparmiate (una dopo ogni dispatch)
+00:02:40.616 I [diag] intervalli delle chiamate del gioco: min 15340 us, medio 35929 us, max 1389790 us (600)
+00:02:40.616 I [diag] intervalli delle nostre chiamate di flip: min 5 us, medio 6 us, max 33 us (600)
+00:02:40.616 I [diag] intervalli SubmitDone: nel driver: min 10 us, medio 13583 us, max 28503 us (1200)
+00:02:40.616 I [diag] intervalli SubmitDone: attesa del nostro lock: min 0 us, medio 1 us, max 43 us (1200)
+00:02:40.616 I [diag] il gioco chiama sceGnmSubmitDone: 1200 volte, 16310918 us dentro in tutto, max 28512 us
+00:02:40.616 I [diag] DingDong del gioco: 0
+00:02:40.616 I [diag] intervalli DURATA dei flip dei fotogrammi veri: min 32 us, medio 38 us, max 121 us (600)
+00:02:40.616 I [pacing] a schermo per 1/2/3/4/5+ vblank - veri: 596 1 0 1 2 | generati: 600 0 0 0 0 | campioni persi 0
+00:02:40.616 I [diag] intervalli uscita dal flip -> ingresso in SubmitDone: min 1 us, medio 3053 us, max 190748 us (1199)
+00:02:40.616 I [diag] SUL POSTO generato a schermo per 1/2/3/4 refresh: 0 0 0 0
+00:02:40.616 I [diag] vblank in piu' aspettati per la coda piena: 0 | flip CPU chiamati fuori griglia (refresh salvati): 0
+00:02:40.616 I [fg] generati 3598 | fotogrammi senza 1 | flip in piu' rifiutati 0 | attese del ritmo 0 (media 0 us, scadute 0) | coda massima 2 | attese della rete prima del gioco (2 buffer) 0 | senza per GPU indietro 0
+00:02:40.617 I [plugin] frame 3600: 27906 dword fusi su 1 buffer (gioco 27970, flip a +27906), rc 0x00000000
+00:02:40.808 I [diag] fotogramma lungo: il gioco torna al flip dopo 191 ms (chiamata 3600, 0 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:02:52.228 I [stato] gioco 29.8 fps, schermo 59.7 fps | SR attiva fbsr3-pico-fidelity-femto | FG attiva 2× fbfg-lite5 | libera: diretta 3036 MiB, flessibile 69 MiB, sistema 96 MiB | GnmScale 52 MiB | menu chiuso | avvisi 1, errori 0 | ultimo: [fg] fg_f
+00:03:00.770 I [plugin] chiamata 4200: innestati 4199 | niente flip 0 | troppo grande 0 | coda invalida 0 | illeggibile 0 | count strano 0 | max 32982 dword
+00:03:00.770 I [perf] CPU nell'hook: 86.76 us/frame | lock 0.65 | pad 8.17 | prep 20.86 | passate 56.29 | picco 221 us su 600 frame (~1,6 GHz, tempo di orologio)
+00:03:00.770 I [fg] barriere fra i dispatch: 15000 emesse, 0 risparmiate (una dopo ogni dispatch)
+00:03:00.770 I [diag] intervalli delle chiamate del gioco: min 14762 us, medio 33589 us, max 191600 us (600)
+00:03:00.770 I [diag] intervalli delle nostre chiamate di flip: min 5 us, medio 6 us, max 45 us (600)
+00:03:00.770 I [diag] intervalli SubmitDone: nel driver: min 9 us, medio 13732 us, max 28069 us (1200)
+00:03:00.770 I [diag] intervalli SubmitDone: attesa del nostro lock: min 0 us, medio 1 us, max 74 us (1200)
+00:03:00.770 I [diag] il gioco chiama sceGnmSubmitDone: 1200 volte, 16489603 us dentro in tutto, max 28078 us
+00:03:00.770 I [diag] DingDong del gioco: 0
+00:03:00.770 I [diag] intervalli DURATA dei flip dei fotogrammi veri: min 33 us, medio 39 us, max 102 us (600)
+00:03:00.770 I [pacing] a schermo per 1/2/3/4/5+ vblank - veri: 599 0 0 0 1 | generati: 600 0 0 0 0 | campioni persi 0
+00:03:00.770 I [diag] intervalli uscita dal flip -> ingresso in SubmitDone: min 1 us, medio 2888 us, max 191032 us (1200)
+00:03:00.770 I [diag] SUL POSTO generato a schermo per 1/2/3/4 refresh: 0 0 0 0
+00:03:00.770 I [diag] vblank in piu' aspettati per la coda piena: 0 | flip CPU chiamati fuori griglia (refresh salvati): 0
+00:03:00.770 I [fg] generati 4198 | fotogrammi senza 1 | flip in piu' rifiutati 0 | attese del ritmo 0 (media 0 us, scadute 0) | coda massima 2 | attese della rete prima del gioco (2 buffer) 0 | senza per GPU indietro 0
+00:03:00.770 I [plugin] frame 4200: 27906 dword fusi su 1 buffer (gioco 27970, flip a +27906), rc 0x00000000
+00:03:00.953 I [diag] fotogramma lungo: il gioco torna al flip dopo 182 ms (chiamata 4200, 0 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:03:17.805 I [diag] fotogramma lungo: il gioco torna al flip dopo 134 ms (chiamata 4703, 503 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:03:19.062 I [diag] fotogramma lungo: il gioco torna al flip dopo 874 ms (chiamata 4716, 516 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:03:19.982 I [diag] fotogramma lungo: il gioco torna al flip dopo 920 ms (chiamata 4717, 517 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:03:20.700 I [diag] fotogramma lungo: il gioco torna al flip dopo 717 ms (chiamata 4718, 518 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:03:22.242 I [stato] gioco 27.3 fps, schermo 54.6 fps | SR attiva fbsr3-pico-fidelity-femto | FG attiva 2× fbfg-lite5 | libera: diretta 3036 MiB, flessibile 69 MiB, sistema 96 MiB | GnmScale 52 MiB | menu chiuso | avvisi 1, errori 0 | ultimo: [fg] fg_f
+00:03:23.443 I [plugin] chiamata 4800: innestati 4799 | niente flip 0 | troppo grande 0 | coda invalida 0 | illeggibile 0 | count strano 0 | max 99972 dword
+00:03:23.443 I [perf] CPU nell'hook: 86.69 us/frame | lock 0.66 | pad 8.19 | prep 20.62 | passate 56.43 | picco 199 us su 600 frame (~1,6 GHz, tempo di orologio)
+00:03:23.443 I [perf] prepareFlip spostato 29 volte in questa finestra (ultimo +21688)
+00:03:23.443 I [fg] barriere fra i dispatch: 15000 emesse, 0 risparmiate (una dopo ogni dispatch)
+00:03:23.443 I [diag] intervalli delle chiamate del gioco: min 14847 us, medio 37787 us, max 920183 us (600)
+00:03:23.443 I [diag] intervalli delle nostre chiamate di flip: min 5 us, medio 6 us, max 40 us (600)
+00:03:23.443 I [diag] intervalli SubmitDone: nel driver: min 10 us, medio 13428 us, max 28394 us (1200)
+00:03:23.443 I [diag] intervalli SubmitDone: attesa del nostro lock: min 0 us, medio 1 us, max 63 us (1200)
+00:03:23.443 I [diag] il gioco chiama sceGnmSubmitDone: 1200 volte, 16124629 us dentro in tutto, max 28412 us
+00:03:23.443 I [diag] DingDong del gioco: 0
+00:03:23.443 I [diag] intervalli DURATA dei flip dei fotogrammi veri: min 32 us, medio 39 us, max 95 us (600)
+00:03:23.443 I [pacing] a schermo per 1/2/3/4/5+ vblank - veri: 593 0 2 0 5 | generati: 600 0 0 0 0 | campioni persi 0
+00:03:23.443 I [diag] intervalli uscita dal flip -> ingresso in SubmitDone: min 1 us, medio 5288 us, max 919781 us (1200)
+00:03:23.443 I [diag] SUL POSTO generato a schermo per 1/2/3/4 refresh: 0 0 0 0
+00:03:23.443 I [diag] vblank in piu' aspettati per la coda piena: 0 | flip CPU chiamati fuori griglia (refresh salvati): 0
+00:03:23.443 I [fg] generati 4798 | fotogrammi senza 1 | flip in piu' rifiutati 0 | attese del ritmo 0 (media 0 us, scadute 0) | coda massima 2 | attese della rete prima del gioco (2 buffer) 0 | senza per GPU indietro 0
+00:03:23.443 I [plugin] frame 4800: 21688 dword fusi su 1 buffer (gioco 21752, flip a +21688), rc 0x00000000
+00:03:23.634 I [diag] fotogramma lungo: il gioco torna al flip dopo 191 ms (chiamata 4800, 0 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:03:26.578 I [fg] STALLO: il gioco non entra nel flip da 2000 ms, stadio 6 (uscito 2000 ms fa); flip in coda 0 (GPU 0), a schermo idx 1, flip totali 9659; fgProg 4=0 5=0 6=0, fgDoneSeq 0, cpuNeed 0 0, genSel 0, lavori 0 0, adattiva 0 (n 2), fgMult 2
+00:03:30.101 I [diag] fotogramma lungo: il gioco torna al flip dopo 241 ms (chiamata 4832, 32 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:03:30.284 I [diag] fotogramma lungo: il gioco torna al flip dopo 84 ms (chiamata 4836, 36 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:03:47.165 I [diag] fotogramma lungo: il gioco torna al flip dopo 332 ms (chiamata 5328, 528 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:03:49.502 I [plugin] chiamata 5400: innestati 5399 | niente flip 0 | troppo grande 0 | coda invalida 0 | illeggibile 0 | count strano 0 | max 247200 dword
+00:03:49.502 I [perf] CPU nell'hook: 86.92 us/frame | lock 0.66 | pad 8.12 | prep 20.28 | passate 57.03 | picco 202 us su 600 frame (~1,6 GHz, tempo di orologio)
+00:03:49.502 I [perf] prepareFlip spostato 209 volte in questa finestra (ultimo +22922)
+00:03:49.502 I [fg] barriere fra i dispatch: 15000 emesse, 0 risparmiate (una dopo ogni dispatch)
+00:03:49.502 I [diag] intervalli delle chiamate del gioco: min 15270 us, medio 43432 us, max 5265362 us (600)
+00:03:49.502 I [diag] intervalli delle nostre chiamate di flip: min 5 us, medio 6 us, max 27 us (600)
+00:03:49.503 I [diag] intervalli SubmitDone: nel driver: min 10 us, medio 12817 us, max 31019 us (1200)
+00:03:49.503 I [diag] intervalli SubmitDone: attesa del nostro lock: min 0 us, medio 2 us, max 51 us (1200)
+00:03:49.503 I [diag] il gioco chiama sceGnmSubmitDone: 1200 volte, 15391448 us dentro in tutto, max 31028 us
+00:03:49.503 I [diag] DingDong del gioco: 0
+00:03:49.503 I [diag] intervalli DURATA dei flip dei fotogrammi veri: min 32 us, medio 39 us, max 107 us (600)
+00:03:49.503 I [pacing] a schermo per 1/2/3/4/5+ vblank - veri: 588 3 4 1 4 | generati: 600 0 0 0 0 | campioni persi 0
+00:03:49.503 I [diag] intervalli uscita dal flip -> ingresso in SubmitDone: min 1 us, medio 4332 us, max 331969 us (1199)
+00:03:49.503 I [diag] SUL POSTO generato a schermo per 1/2/3/4 refresh: 0 0 0 0
+00:03:49.503 I [diag] vblank in piu' aspettati per la coda piena: 0 | flip CPU chiamati fuori griglia (refresh salvati): 0
+00:03:49.503 I [fg] generati 5398 | fotogrammi senza 1 | flip in piu' rifiutati 0 | attese del ritmo 0 (media 0 us, scadute 0) | coda massima 2 | attese della rete prima del gioco (2 buffer) 0 | senza per GPU indietro 0
+00:03:49.503 I [plugin] frame 5400: 22922 dword fusi su 1 buffer (gioco 22986, flip a +22922), rc 0x00000000
+00:03:49.694 I [diag] fotogramma lungo: il gioco torna al flip dopo 191 ms (chiamata 5400, 0 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:03:52.272 I [stato] gioco 23.8 fps, schermo 47.6 fps | SR attiva fbsr3-pico-fidelity-femto | FG attiva 2× fbfg-lite5 | libera: diretta 2982 MiB, flessibile 69 MiB, sistema 96 MiB | GnmScale 52 MiB | menu chiuso | avvisi 1, errori 0 | ultimo: [fg] fg_f
+00:03:59.178 I [fg] STALLO: il gioco non entra nel flip da 2000 ms, stadio 6 (uscito 2000 ms fa); flip in coda 0 (GPU 0), a schermo idx 1, flip totali 11251; fgProg 4=0 5=0 6=0, fgDoneSeq 0, cpuNeed 0 0, genSel 0, lavori 0 0, adattiva 0 (n 2), fgMult 2
+00:04:07.102 I [fg] STALLO: il gioco non entra nel flip da 2000 ms, stadio 6 (uscito 2000 ms fa); flip in coda 0 (GPU 0), a schermo idx 1, flip totali 11259; fgProg 4=0 5=0 6=0, fgDoneSeq 0, cpuNeed 0 0, genSel 0, lavori 0 0, adattiva 0 (n 2), fgMult 2
+00:04:09.395 I [fg] STALLO: il gioco non entra nel flip da 2000 ms, stadio 6 (uscito 1999 ms fa); flip in coda 0 (GPU 0), a schermo idx 0, flip totali 11261; fgProg 4=0 5=0 6=0, fgDoneSeq 0, cpuNeed 0 0, genSel 0, lavori 0 0, adattiva 0 (n 2), fgMult 2
+00:04:14.626 I [diag] fotogramma lungo: il gioco torna al flip dopo 549 ms (chiamata 5655, 255 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:04:16.627 I [fg] STALLO: il gioco non entra nel flip da 2000 ms, stadio 6 (uscito 1999 ms fa); flip in coda 0 (GPU 0), a schermo idx 1, flip totali 11311; fgProg 4=0 5=0 6=0, fgDoneSeq 0, cpuNeed 0 0, genSel 0, lavori 0 0, adattiva 0 (n 2), fgMult 2
+00:04:21.595 I [diag] fotogramma lungo: il gioco torna al flip dopo 517 ms (chiamata 5657, 257 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:04:23.596 I [fg] STALLO: il gioco non entra nel flip da 2000 ms, stadio 6 (uscito 1999 ms fa); flip in coda 0 (GPU 0), a schermo idx 1, flip totali 11315; fgProg 4=0 5=0 6=0, fgDoneSeq 0, cpuNeed 0 0, genSel 0, lavori 0 0, adattiva 0 (n 2), fgMult 2
+00:04:24.112 I [stato] gioco 5.7 fps, schermo 11.4 fps | SR attiva fbsr3-pico-fidelity-femto | FG attiva 2× fbfg-lite5 | libera: diretta 2530 MiB, flessibile 69 MiB, sistema 96 MiB | GnmScale 52 MiB | menu chiuso | avvisi 1, errori 0 | ultimo: [fg] fg_fl
+00:04:24.546 I [diag] fotogramma lungo: il gioco torna al flip dopo 434 ms (chiamata 5659, 259 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:04:24.820 I [diag] fotogramma lungo: il gioco torna al flip dopo 273 ms (chiamata 5660, 260 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:04:25.070 I [diag] fotogramma lungo: il gioco torna al flip dopo 250 ms (chiamata 5661, 261 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:04:25.206 I [diag] fotogramma lungo: il gioco torna al flip dopo 135 ms (chiamata 5662, 262 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:04:26.457 I [diag] fotogramma lungo: il gioco torna al flip dopo 301 ms (chiamata 5691, 291 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:04:30.363 I [diag] fotogramma lungo: il gioco torna al flip dopo 1221 ms (chiamata 5773, 373 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:04:30.702 I [diag] fotogramma lungo: il gioco torna al flip dopo 338 ms (chiamata 5774, 374 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:04:38.218 I [plugin] chiamata 6000: innestati 5999 | niente flip 0 | troppo grande 0 | coda invalida 0 | illeggibile 0 | count strano 0 | max 247200 dword
+00:04:38.218 I [perf] CPU nell'hook: 89.54 us/frame | lock 0.66 | pad 8.49 | prep 21.96 | passate 57.58 | picco 302 us su 600 frame (~1,6 GHz, tempo di orologio)
+00:04:38.218 I [perf] prepareFlip spostato 22 volte in questa finestra (ultimo +23076)
+00:04:38.218 I [fg] barriere fra i dispatch: 15000 emesse, 0 risparmiate (una dopo ogni dispatch)
+00:04:38.218 I [diag] intervalli delle chiamate del gioco: min 15373 us, medio 81192 us, max 7855450 us (600)
+00:04:38.218 I [diag] intervalli delle nostre chiamate di flip: min 5 us, medio 6 us, max 45 us (600)
+00:04:38.218 I [diag] intervalli SubmitDone: nel driver: min 10 us, medio 12881 us, max 28344 us (1200)
+00:04:38.218 I [diag] intervalli SubmitDone: attesa del nostro lock: min 0 us, medio 2 us, max 44 us (1200)
+00:04:38.218 I [diag] il gioco chiama sceGnmSubmitDone: 1200 volte, 15470829 us dentro in tutto, max 28355 us
+00:04:38.218 I [diag] DingDong del gioco: 0
+00:04:38.218 I [diag] intervalli DURATA dei flip dei fotogrammi veri: min 32 us, medio 39 us, max 177 us (600)
+00:04:38.218 I [pacing] a schermo per 1/2/3/4/5+ vblank - veri: 580 2 1 0 15 | generati: 599 0 0 0 0 | campioni persi 1
+00:04:38.218 I [diag] intervalli uscita dal flip -> ingresso in SubmitDone: min 1 us, medio 5667 us, max 549021 us (1194)
+00:04:38.218 I [diag] SUL POSTO generato a schermo per 1/2/3/4 refresh: 0 0 0 0
+00:04:38.218 I [diag] vblank in piu' aspettati per la coda piena: 0 | flip CPU chiamati fuori griglia (refresh salvati): 0
+00:04:38.218 I [fg] generati 5998 | fotogrammi senza 1 | flip in piu' rifiutati 0 | attese del ritmo 0 (media 0 us, scadute 0) | coda massima 2 | attese della rete prima del gioco (2 buffer) 0 | senza per GPU indietro 0
+00:04:38.218 I [plugin] frame 6000: 23076 dword fusi su 1 buffer (gioco 23140, flip a +23076), rc 0x00000000
+00:04:38.410 I [diag] fotogramma lungo: il gioco torna al flip dopo 192 ms (chiamata 6000, 0 dopo il consuntivo) | ultima SubmitDone 0 ms
+00:04:41.220 I [fg] STALLO: il gioco non entra nel flip da 2000 ms, stadio 6 (uscito 2000 ms fa); flip in coda 0 (GPU 0), a schermo idx 1, flip totali 12051; fgProg 4=0 5=0 6=0, fgDoneSeq 0, cpuNeed 0 0, genSel 0, lavori 0 0, adattiva 0 (n 2), fgMult 2
+00:04:59.669 I [stato] gioco 10.3 fps, schermo 20.7 fps | SR attiva fbsr3-pico-fidelity-femto | FG attiva 2× fbfg-lite5 | libera: diretta 2412 MiB, flessibile 69 MiB, sistema 96 MiB | GnmScale 52 MiB | menu chiuso | avvisi 1, errori 0 | ultimo: [fg] fg_f

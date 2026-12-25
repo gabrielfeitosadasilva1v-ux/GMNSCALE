@@ -1,0 +1,32 @@
+{
+  "model": "FSR1-RCAS",
+  "approach": "AMD FidelityFX Super Resolution 1.0, sola passata RCAS: unsharp a croce 5 tap con guadagno limitato per canale",
+  "scale": 1,
+  "factor": 1,
+  "target": "cs_6_0",
+  "api": "PS4 GNM (compute)",
+  "threadgroup": [
+    8,
+    8,
+    1
+  ],
+  "weights_file": null,
+  "tex_format": "R16G16B16A16_FLOAT",
+  "grids": {
+    "full": "risoluzione del fotogramma"
+  },
+  "dispatch": "ceil(Wgrid/8) x ceil(Hgrid/8)",
+  "buffers": {},
+  "passes": [
+    {
+      "shader": "rcas.hlsl",
+      "type": "fsr_rcas",
+      "texture_in": "input_full",
+      "texture_out": "result",
+      "grid": "full"
+    }
+  ],
+  "note": "Una sola passata, ZERO attivazioni: legge il fotogramma da t0 e lo riscrive in u0. E' la configurazione di FSR che ha senso quando ingresso e uscita hanno la stessa risoluzione, cioe' sempre finche' il plugin registra i propri buffer con gli attributi del gioco.",
+  "precision": "float32. Vedi la nota in fsr1: le tre cartelle di precisione contengono lo stesso binario.",
+  "requirements": "ingresso percettivo (post tone mapping, gamma applicata) in [0,1]."
+}

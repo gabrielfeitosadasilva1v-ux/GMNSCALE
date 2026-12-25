@@ -1,0 +1,5 @@
+gnmscale_dataset 1
+rgb 960 540 rgba8
+hl 960 540 rgba8 000
+dz 960 540 r16f_log2_distanza 000
+# tre fotogrammi consecutivi del gioco (_0 _1 _2): rgb = il fotogramma, hl = la scena senza HUD, dz = L = log2(distanza / piano vicino). tools/dataset_to_png.py li converte.
