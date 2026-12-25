@@ -61,9 +61,9 @@ def pack_weights(model: Femto, path: Path):
     hb = model.head.bias.detach().cpu().numpy()
     vals.extend(float(v) for v in hb)  # offset 144, four values
     tw = model.tail.weight.detach().cpu().numpy() # [3,4,1,1]
-    for oc in range(3):
+    for oc in range(4):  # Cout is padded to four channels in the packed tail.
         for ic in range(4):
-            vals.append(float(tw[oc,ic,0,0]))
+            vals.append(float(tw[oc,ic,0,0]) if oc < 3 else 0.0)
     tb = model.tail.bias.detach().cpu().numpy()
     vals.extend(float(v) for v in tb)
     vals.append(0.0) # padded fourth tail bias
