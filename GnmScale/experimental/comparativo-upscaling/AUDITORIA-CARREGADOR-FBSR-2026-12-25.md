@@ -93,3 +93,24 @@ Entretanto, ainda não temos o código de exportação/treinamento nem os fontes
 - `GnmScale/models/fbsr-v3/fp16/manifest.json`.
 - `GnmScale/models/fsr1-rcas/fp16/manifest.json`.
 - Strings extraídas estaticamente de `GnmScale/gnmscale_plugin.prx`.
+
+
+## Nova rota de compilação identificada
+
+Foi encontrada uma ferramenta pública independente, `PS4-OpenGNM/opengnm-psbc`, que converte SPIR-V em containers Shader Binary GNM. A documentação lista suporte legado para PS4 base GFX7 e PS4 Pro GFX8/NEO e oferece compilação de compute shaders. O README também informa testes automatizados para validar a estrutura do binário e CRC32.
+
+Comando documentado para compute shader (o exemplo padrão não define explicitamente o alvo PS4):
+```sh
+opengnm-psbc -s compute -f input.spv -o output.sb
+```
+
+A ferramenta é uma possível ponte para produzir o container `.sb` correto, mas há uma ressalva decisiva: a validação em hardware descrita pelo projeto é de shaders VS+PS; a documentação não afirma validação de compute shader em hardware PS4 real. Além disso, o GnmScale pode exigir convenções de recursos, bindings e metadados específicas que não são resolvidas apenas gerando um `.sb`.
+
+Links:
+- https://github.com/PS4-OpenGNM/opengnm-psbc
+- https://ps4-opengnm.github.io/opengnm/guides/shaders/
+- https://ps4-opengnm.github.io/opengnm/reference/shaderbinary/
+
+### Decisão técnica atual
+
+A próxima prova de conceito deve ser um compute shader mínimo, independente, sem alterar nenhum asset existente: compilar para alvo PS4 GFX7, validar o container com o verificador do projeto, e só depois estudar como mapear seus bindings para o formato de pass que o plugin GnmScale aceita. Não inserir esse shader em `models/` ainda: o manifest do plugin e os bindings GPU precisam ser confirmados primeiro.
