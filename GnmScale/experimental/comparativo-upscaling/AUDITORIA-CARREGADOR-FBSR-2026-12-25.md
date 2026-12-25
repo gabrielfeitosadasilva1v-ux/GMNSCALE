@@ -114,3 +114,19 @@ Links:
 ### Decisão técnica atual
 
 A próxima prova de conceito deve ser um compute shader mínimo, independente, sem alterar nenhum asset existente: compilar para alvo PS4 GFX7, validar o container com o verificador do projeto, e só depois estudar como mapear seus bindings para o formato de pass que o plugin GnmScale aceita. Não inserir esse shader em `models/` ainda: o manifest do plugin e os bindings GPU precisam ser confirmados primeiro.
+
+
+## Verificação binária adicional dos shaders
+
+Foi feita leitura dos bytes dos 18 shaders presentes nos três modelos auditados (`fbsr-v3`, Femto e RCAS). Todos os 18 apresentam:
+
+- marcador `Shdr` no offset 36;
+- versão de container 7.2;
+- tipo de estágio 4 (compute);
+- target GPU mode 1 (PS4 base/GFX7).
+
+Os arquivos do FBSR-v3 são 16/16 e os manifests referenciam os 16 nomes correspondentes. O Femto contém seu único shader e o RCAS contém seu shader único. Os pesos também fecham exatamente com os tamanhos declarados: Femto 168 floats FP32 = 672 bytes; FBSR-v3 25.335 floats FP32 = 101.340 bytes.
+
+A leitura do header confirma o container e o estágio/target declarados; não é uma validação de ISA, CRC, bindings ou execução.
+
+Foi adicionado `audit_gnm_assets.py`, um verificador estático reproduzível que checa referências do manifest, presença dos arquivos, header GNM, estágio compute, alvo PS4 base e comprimento dos pesos. Ele não modifica nenhum arquivo de modelo.
