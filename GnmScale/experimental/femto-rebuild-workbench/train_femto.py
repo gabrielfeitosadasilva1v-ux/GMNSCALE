@@ -119,12 +119,14 @@ def main():
             pack_weights(model, out/"weights.bin")
         if (epoch+1)%10==0:
             print(f"epoch={epoch+1}/{args.epochs} loss={mean:.6f} best={best:.6f}", flush=True)
-    meta=pack_weights(model,out/"weights-final.bin")
+    final_meta=pack_weights(model,out/"weights-final.bin")
+    best_raw=(out/"weights.bin").read_bytes()
+    best_meta={"float_count":len(best_raw)//4,"bytes":len(best_raw),"sha256":__import__("hashlib").sha256(best_raw).hexdigest()}
     (out/"training.json").write_text(json.dumps({
         "architecture":"Conv3x3(3->4)+LeakyReLU(0.1)+Conv1x1(4->3)+residual",
         "dataset_frames":len(frames),"epochs":args.epochs,"steps_per_epoch":args.steps_per_epoch,
         "best_training_loss":best,"last_training_loss":history[-1],
-        "weights":meta,"warning":"Synthetic degradation on a small captured game dataset; visual quality and PS4 runtime are not yet validated."
+        "best_weights":best_meta,"final_weights":final_meta,"warning":"Synthetic degradation on a small captured game dataset; visual quality and PS4 runtime are not yet validated."
     },indent=2)+"\n")
     print(json.dumps(meta), flush=True)
 
