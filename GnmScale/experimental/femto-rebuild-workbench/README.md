@@ -48,3 +48,8 @@ Para gerar um `.sb` novo e carregável ainda precisamos:
 5. Só então verificar compatibilidade do pass no PRX e executar em PS4 Slim.
 
 **Não copie esta pasta para `models/`.** Ela não contém um modelo instalável. Frame Generation, FPS, PRX e perfis não foram alterados.
+
+
+## Weight-training pipeline
+
+`train_femto.py` trains the exact 3→4→3 residual topology described by the existing Femto manifest and packs 168 little-endian FP32 values into the manifest's declared offsets. The workflow reuses the known-good Femto `.sb` and manifest in a separate model directory; the output is a candidate for PS4 testing, not a claim of measured visual improvement.
