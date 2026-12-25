@@ -1,0 +1,54 @@
+name: Extract GnmScale archive
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "GnmScale chat gpt.zip"
+      - ".github/workflows/extract-gnmscale.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Extract project archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive="GnmScale chat gpt.zip"
+          test -f "$archive" || { echo "Arquivo não encontrado: $archive"; exit 1; }
+          rm -rf /tmp/gnmscale-extract
+          mkdir -p /tmp/gnmscale-extract
+          unzip -q "$archive" -d /tmp/gnmscale-extract
+          rm -rf GnmScale
+          if [ -d /tmp/gnmscale-extract/GnmScale ]; then
+            cp -a /tmp/gnmscale-extract/GnmScale ./GnmScale
+          else
+            mkdir -p GnmScale
+            cp -a /tmp/gnmscale-extract/. ./GnmScale/
+          fi
+          echo "Arquivos extraídos:"
+          find GnmScale -type f | sort
+          echo "Total de arquivos: $(find GnmScale -type f | wc -l)"
+          du -sh GnmScale
+
+      - name: Commit extracted project
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add GnmScale
+          if git diff --cached --quiet; then
+            echo "Nenhuma alteração para gravar."
+          else
+            git commit -m "Extract GnmScale project files"
+            git push
+          fi
