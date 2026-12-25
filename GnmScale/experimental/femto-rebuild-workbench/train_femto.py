@@ -27,9 +27,12 @@ def load_frames(root: Path):
     frames = []
     for p in paths:
         a = np.fromfile(p, dtype=np.uint8)
-        if a.size != W * H * 3:
-            raise ValueError(f"{p}: expected {W*H*3} bytes, got {a.size}")
-        t = torch.from_numpy(a.copy().reshape(H, W, 3)).permute(2,0,1).float()/255.0
+        if a.size != W * H * 4:
+            raise ValueError(f"{p}: expected {W*H*4} RGBA8 bytes, got {a.size}")
+        # Capture metadata declares rgba8; alpha is not part of the RGB model input.
+        rgba = a.copy().reshape(H, W, 4)
+        rgb = rgba[:, :, :3].copy()
+        t = torch.from_numpy(rgb).permute(2,0,1).float()/255.0
         frames.append(t)
     if len(frames) < 2:
         raise ValueError("Need at least two RGB raw frames from the captured game dataset.")
