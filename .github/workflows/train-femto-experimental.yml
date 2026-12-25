@@ -1,0 +1,64 @@
+name: Train Femto-compatible experimental weights
+
+on:
+  workflow_dispatch:
+    inputs:
+      epochs:
+        description: Training epochs
+        required: true
+        default: "150"
+      steps_per_epoch:
+        description: Batches per epoch
+        required: true
+        default: "80"
+
+permissions:
+  contents: read
+
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout GnmScale dataset and workbench
+        uses: actions/checkout@v4
+        with:
+          ref: experiment/femto-rebuild-workbench
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install training dependencies
+        run: python -m pip install --upgrade pip numpy torch
+      - name: Train and pack 168-float Femto weights
+        run: |
+          python GnmScale/experimental/femto-rebuild-workbench/train_femto.py \
+            --dataset GnmScale/dataset/CUSA03041 \
+            --out build/femto-trained \
+            --epochs "${{ inputs.epochs }}" \
+            --steps-per-epoch "${{ inputs.steps_per_epoch }}"
+      - name: Verify binary layout
+        run: |
+          python - <<'PY'
+          import json, math, pathlib, struct
+          p = pathlib.Path("build/femto-trained/weights.bin")
+          b = p.read_bytes()
+          assert len(b) == 672, len(b)
+          v = struct.unpack("<168f", b)
+          assert all(math.isfinite(x) for x in v)
+          m = json.loads(pathlib.Path("GnmScale/models/fbsr3-pico-fidelity-femto/fp16/manifest.json").read_text())
+          q = m["passes"][0]
+          assert q["weights_float_count"] == 168
+          print("PASS: 672-byte weights.bin, 168 finite FP32 values, manifest count matches")
+          PY
+      - name: Upload experimental weights (not installable)
+        uses: actions/upload-artifact@v4
+        with:
+          name: femto-trained-weights-experimental-not-installable
+          path: |
+            build/femto-trained/weights.bin
+            build/femto-trained/weights-final.bin
+            build/femto-trained/training.json
+          if-no-files-found: error
+          retention-days: 14
