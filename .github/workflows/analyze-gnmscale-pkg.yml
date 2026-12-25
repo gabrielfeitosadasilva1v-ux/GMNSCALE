@@ -1,0 +1,62 @@
+name: Analyze GnmScale PKG (no install)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/analyze-gnmscale-pkg.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  download-and-inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Download PKG from MediaFire
+        shell: bash
+        run: |
+          set -euo pipefail
+          URL='https://www.mediafire.com/file/6s7bk3jhlziwr5r/IV0000-GNMS00001_00-GNMSCALE00000000-nofg.pkg/file'
+          mkdir -p work
+          curl --fail --location --retry 3 --retry-all-errors \
+            --user-agent 'Mozilla/5.0' "$URL" \
+            --output work/GnmScale-NOFG.pkg
+          SIZE=$(stat -c%s work/GnmScale-NOFG.pkg)
+          echo "Downloaded bytes: $SIZE"
+          if [ "$SIZE" -lt 1000000 ]; then
+            echo "Download is unexpectedly small; likely a MediaFire HTML page."
+            head -c 500 work/GnmScale-NOFG.pkg || true
+            exit 1
+          fi
+          MAGIC=$(od -An -tx1 -N4 work/GnmScale-NOFG.pkg | tr -d ' \n')
+          echo "First four bytes: $MAGIC"
+          if [ "$MAGIC" != "7f504b47" ]; then
+            echo "The downloaded file does not have the expected PS4 PKG magic."
+            file work/GnmScale-NOFG.pkg || true
+            exit 1
+          fi
+          sha256sum work/GnmScale-NOFG.pkg | tee work/SHA256.txt
+          file work/GnmScale-NOFG.pkg | tee work/file-info.txt
+          xxd -l 256 work/GnmScale-NOFG.pkg | tee work/header-hex.txt
+
+      - name: Inspect package structure without installing
+        shell: bash
+        run: |
+          set +e
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq p7zip-full
+          7z l work/GnmScale-NOFG.pkg > work/7zip-listing.txt 2>&1
+          echo "7z exit code: $?" >> work/7zip-listing.txt
+          strings -a -n 8 work/GnmScale-NOFG.pkg > work/strings.txt
+          grep -Eai 'GNMSCALE|GnmScale|\.prx|\.sprx|\.elf|\.json|\.ini|shader|source|github|version|frame|hdr|fbsr|fbfg' work/strings.txt > work/relevant-strings.txt || true
+          set -e
+
+      - name: Upload package and inspection report
+        uses: actions/upload-artifact@v4
+        with:
+          name: gnmscale-nofg-pkg-analysis
+          path: work/
+          if-no-files-found: error
+          retention-days: 7
