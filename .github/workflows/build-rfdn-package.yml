@@ -1,0 +1,62 @@
+name: Build RFDN x4 research package
+
+on:
+  push:
+    branches:
+      - experiment/comparativo-upscaling
+    paths:
+      - ".github/workflows/build-rfdn-package.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download official RFDN repository
+        run: |
+          set -euo pipefail
+          curl -L --fail --retry 3 https://codeload.github.com/njulj/RFDN/zip/refs/heads/master -o /tmp/rfdn.zip
+          mkdir -p /tmp/source
+          unzip -q /tmp/rfdn.zip -d /tmp/source
+          test -s /tmp/source/RFDN-master/trained_model/RFDN_AIM.pth
+          test -s /tmp/source/RFDN-master/RFDN.py
+          test -s /tmp/source/RFDN-master/block.py
+          test -s /tmp/source/RFDN-master/LICENSE
+      - name: Assemble isolated package
+        run: |
+          set -euo pipefail
+          OUT="$RUNNER_TEMP/RFDN-x4-PESQUISA"
+          mkdir -p "$OUT/RFDN-x4-source"
+          cp /tmp/source/RFDN-master/RFDN.py "$OUT/RFDN-x4-source/"
+          cp /tmp/source/RFDN-master/block.py "$OUT/RFDN-x4-source/"
+          cp /tmp/source/RFDN-master/test.py "$OUT/RFDN-x4-source/"
+          cp /tmp/source/RFDN-master/LICENSE "$OUT/RFDN-x4-source/"
+          mkdir -p "$OUT/RFDN-x4-source/trained_model"
+          cp /tmp/source/RFDN-master/trained_model/RFDN_AIM.pth "$OUT/RFDN-x4-source/trained_model/"
+          cat > "$OUT/LEIA-ANTES.txt" <<'EOF'
+          PACOTE DE PESQUISA RFDN x4 — NÃO COPIAR DIRETAMENTE PARA models/
+          
+          Este pacote contém o checkpoint PyTorch oficial e o código de referência RFDN.
+          O checkpoint .pth NÃO é um weights.bin do GnmScale e não contém shaders PS4 .sb.
+          O plugin atual é compilado e seu carregador de novos engines ainda não foi confirmado.
+          Copiar este diretório para GnmScale/models não cria compatibilidade e pode provocar
+          erro de carregamento se for interpretado como um modelo instalável.
+          
+          Próxima etapa: converter a rede/pesos para kernels Compute PS4 GFX7, validar o
+          manifesto/runtime e só então criar um pacote instalável no formato nativo.
+          
+          Não altera FBFG, Frame Generation, FPS, perfis ou arquivos de jogos.
+          Fonte: https://github.com/njulj/RFDN (licença MIT; manter LICENSE).
+          EOF
+          cd "$RUNNER_TEMP"
+          zip -qr RFDN-x4-PESQUISA.zip RFDN-x4-PESQUISA
+      - name: Upload package
+        uses: actions/upload-artifact@v4
+        with:
+          name: RFDN-x4-PESQUISA
+          path: ${{ runner.temp }}/RFDN-x4-PESQUISA.zip
+          if-no-files-found: error
+          retention-days: 14
