@@ -55,15 +55,37 @@ jobs:
           m = json.loads(pathlib.Path("GnmScale/models/fbsr3-pico-fidelity-femto/fp16/manifest.json").read_text())
           q = m["passes"][0]
           assert q["weights_float_count"] == 168
+          assert q["shader"] == "net_fused.hlsl"
           print("PASS: 672-byte weights.bin, 168 finite FP32 values, manifest count matches")
           PY
-      - name: Upload experimental weights (not installable)
+      - name: Assemble separate GnmScale model folder
+        run: |
+          MODEL="fbsr3-femto-detail-tuned"
+          DEST="build/package/models/$MODEL/fp16"
+          mkdir -p "$DEST"
+          cp GnmScale/models/fbsr3-pico-fidelity-femto/fp16/manifest.json "$DEST/manifest.json"
+          cp GnmScale/models/fbsr3-pico-fidelity-femto/fp16/net_fused.sb "$DEST/net_fused.sb"
+          cp build/femto-trained/weights.bin "$DEST/weights.bin"
+          cat > "build/package/INSTALL.txt" <<'EOF'
+          Experimental GnmScale model candidate.
+          Copy the included models/fbsr3-femto-detail-tuned folder into GnmScale/models/.
+          It reuses the exact manifest and compiled net_fused.sb from the installed
+          fbsr3-pico-fidelity-femto model; only weights.bin is newly trained.
+          It does not replace existing models, the PRX, profiles, Frame Generation,
+          or FPS settings. Keep intensity at 1.0 for the initial comparison.
+          Training uses the small captured CUSA03041 RGBA8 frame set with synthetic
+          blur/resampling degradation. This package has passed structural checks only;
+          visual quality and execution on physical PS4 hardware are not yet validated.
+          EOF
+          cd build/package
+          zip -qr ../fbsr3-femto-detail-tuned-candidate.zip models/fbsr3-femto-detail-tuned INSTALL.txt
+      - name: Upload model candidate and training diagnostics
         uses: actions/upload-artifact@v4
         with:
-          name: femto-trained-weights-experimental-not-installable
+          name: fbsr3-femto-detail-tuned-candidate-structural-only
           path: |
-            build/femto-trained/weights.bin
-            build/femto-trained/weights-final.bin
+            build/fbsr3-femto-detail-tuned-candidate.zip
             build/femto-trained/training.json
+            build/femto-trained/weights-final.bin
           if-no-files-found: error
           retention-days: 14
